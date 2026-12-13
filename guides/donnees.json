@@ -1881,17 +1881,6 @@
     "format": "guide"
   },
   {
-    "title": "COVID-19 : prise en charge générale",
-    "org": "CHU Sainte-Justine",
-    "cat": "Infections et ITSS",
-    "tags": "protocole guide clinique urgence pédiatrie pédiatrique enfant Sainte-Justine Ste-Justine CHUSJ HSJ SRAS-CoV-2 coronavirus COVID-19: prise en charge générale",
-    "url": "https://www.urgencehsj.ca/protocoles/covid-19/",
-    "desc": "Guide clinique de l’urgence du CHU Sainte-Justine.",
-    "verifie": "2026-10-02",
-    "ajoute": "2026-09-25",
-    "format": "guide"
-  },
-  {
     "title": "Dermite atopique (eczéma)",
     "org": "CHU Sainte-Justine",
     "cat": "Peau et yeux",
@@ -3183,9 +3172,9 @@
     "org": "MSSS",
     "cat": "Santé mentale, dépendances et sommeil",
     "tags": "anxiété TAG trouble d’anxiété généralisée trouble panique attaque de panique ISRS psychothérapie TCC",
-    "url": "https://publications.msss.gouv.qc.ca/msss/fichiers/2021/21-914-23W.pdf",
-    "desc": "Adaptation québécoise (MSSS, janvier 2021) du guide du NICE : repérage, orientation et traitement par étapes.",
-    "verifie": "2026-09-28",
+    "url": "https://publications.msss.gouv.qc.ca/msss/fichiers/2026/26-914-08W.pdf",
+    "desc": "Adaptation québécoise (MSSS, mise à jour 2026) du guide du NICE : repérage, orientation et traitement par étapes.",
+    "verifie": "2026-12-13",
     "ajoute": "2026-09-28",
     "format": "guide"
   },
@@ -3216,9 +3205,9 @@
     "org": "MSSS",
     "cat": "Santé mentale, dépendances et sommeil",
     "tags": "TSPT ESPT stress post-traumatique trauma traumatisme",
-    "url": "https://publications.msss.gouv.qc.ca/msss/fichiers/2023/23-914-01W.pdf",
-    "desc": "Adaptation québécoise (MSSS, avril 2023) du guide NICE NG116 : repérage, psychothérapies et médicaments.",
-    "verifie": "2026-09-28",
+    "url": "https://publications.msss.gouv.qc.ca/msss/fichiers/2026/26-914-16W.pdf",
+    "desc": "Adaptation québécoise (MSSS, avril 2023, mise à jour juillet 2026) du guide NICE NG116 : repérage, psychothérapies et médicaments.",
+    "verifie": "2026-12-13",
     "ajoute": "2026-09-28",
     "format": "guide"
   },
@@ -12086,9 +12075,9 @@
     "org": "CDC des Maskoutains (membres)",
     "cat": "Ressources communautaires",
     "tags": "Groupe d’entraide et de soutien famille Saint-Hyacinthe ressource communautaire organisme",
-    "url": "https://icirfa.org/",
+    "url": "https://fafmrq.org/member/rfa-reseau-famille-action-afmr/",
     "desc": "Organisme communautaire de Saint-Hyacinthe · Groupe d’entraide et de soutien.",
-    "verifie": "2026-10-02",
+    "verifie": "2026-12-13",
     "ajoute": "2026-09-25",
     "type": "communautaire",
     "rubrique": "Groupe d’entraide et de soutien",
@@ -18193,14 +18182,14 @@
     "ajoute": "2026-10-01"
   },
   {
-    "title": "Soins d’affirmation de genre : aide-mémoire pour la première ligne",
+    "title": "Soins d’affirmation de genre : lignes directrices pour la première ligne (EN)",
     "org": "Rainbow Health Ontario (Sherbourne Health)",
     "cat": "Prévention et vaccination",
-    "tags": "transgenre trans non binaire affirmation de genre hormonothérapie féminisante masculinisante œstrogène testostérone suivi hormones",
-    "url": "https://www.rainbowhealthontario.ca/TransHealthGuide/pdf/QRG_FRENCH_March2021.pdf",
-    "desc": "Aide-mémoire en français des lignes directrices de soins primaires : évaluation, hormonothérapie et suivi des patients trans et non binaires.",
-    "format": "outil",
-    "verifie": "2026-10-02",
+    "tags": "transgenre trans non binaire affirmation de genre hormonothérapie féminisante masculinisante œstrogène testostérone suivi hormones Soins d’affirmation de genre : aide-mémoire pour la première ligne",
+    "url": "https://www.rainbowhealthontario.ca/wp-content/uploads/2025/08/Guidelines-4th-Edition-2026.pdf",
+    "desc": "Lignes directrices de Sherbourne Health (4e édition, 2026) : évaluation, hormonothérapie et suivi des patients trans et non binaires. L’aide-mémoire en français n’est plus en ligne.",
+    "format": "guide",
+    "verifie": "2026-12-13",
     "ajoute": "2026-10-01"
   },
   {
