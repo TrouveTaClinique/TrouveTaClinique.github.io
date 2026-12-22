@@ -179,39 +179,16 @@ dates du sitemap selon le contenu réel des pages).
 - Deux PWA indépendantes : `/monteregie-est/` (`sw.js` à la racine) et l'app « Guides »
   (`guides/sw.js`, portée `/guides/`, `guides/manifest.webmanifest`). Augmenter la version du
   cache (`CACHE`) du service worker concerné quand une ressource mise en cache change.
-- Courriels retirés du site le 8 oct. 2026, « jusqu'à nouvel ordre » (une médecin a demandé le retrait
-  de son courriel personnel) : `scripts/masquer-courriels.js` (`PUBLIER_COURRIELS = false`) remplace
-  chaque adresse par « À venir » à la génération des pages et dans les JSON publiés (`donneesPubliques`),
-  même si l'export du classeur en remet dans `data.json`. Exceptions : `contact@trouvetaclinique.ca` et,
-  depuis le 10 oct. 2026, les adresses génériques de recrutement des CISSS : `recrutement.md.cisssme16@…`
-  sur toutes les fiches de cliniques et d'établissements de l'Est du site (`COURRIEL_RECRUTEMENT_EST`,
-  `generer-pages-seo.js`, hors données : la carte n'est pas touchée) et sur la page PTEM, avec
-  `recrutement_omnis.cisssmo16@…` (Ouest). Deux interrupteurs dans `masquer-courriels.js` :
-  `PUBLIER_COURRIELS_SITE` (pages) et `PUBLIER_COURRIELS_CARTE` (JSON publiés et pages des cartes).
-  Vérifié par `scripts/test-courriels-masques.cjs` (aucun autre courriel dans les fichiers publiés,
-  catalogue de guides compris ; les tests suivent les interrupteurs). Le classeur et son export (`PTEM2027_v2.gs`, v5 : courriels et numéros
-  masqués) ne servent plus depuis le 10 oct. 2026 (voir « Notes internes des cliniques »).
-  Ne rien republier sans l'accord explicite du propriétaire.
-- Courriels sur les cartes (13 oct. 2026, accord du propriétaire) : réaffichés pour les cliniques de l'Est
-  seulement (`REGIONS_COURRIELS_CARTE = ['Est']` dans `masquer-courriels.js`, appliqué par
-  `masquerPourCarte`). Depuis le 14 oct. 2026 (choix du propriétaire, après le courriel du recrutement médical
-  de Santé Québec Montérégie-Est), seule la carte de l'Est les affiche : la carte `/monteregie/` remplace, au
-  chargement, les contacts des cliniques et des secteurs de l'Est par l'adresse générale du recrutement
-  (`courrielsGenerauxEst`, `generer-carte-sq-complete.js`). Les 26 adresses d'avant le 8 oct. ont été remises avec
-  `node scripts/restaurer-courriels.js --region=Est --appliquer`. Centre et Ouest : « À venir » (en attente).
-  Pour eux un jour : ajouter la région à `REGIONS_COURRIELS_CARTE`, puis `restaurer-courriels.js --region=…
-  --appliquer` (SEC-C-010 et toute fiche `contactMasque` restent masqués). Les fiches du site gardent
-  l'adresse du CISSS (`PUBLIER_COURRIELS_SITE = false`). Courriels reçus par le formulaire : dans `data.json`
-  (dépôt public) seulement sur demande du propriétaire, et jamais pour le Centre ou l'Ouest d'ici leur accord.
-  Vérifié par `scripts/test-courriels-masques.cjs`. Établissements de l'Est : leurs courriels ne sont plus dans
-  les données depuis le 2 sept. (décision antérieure, `afficherResponsableCourriel: false`). Le 14 oct. 2026,
-  le recrutement médical de Santé Québec Montérégie-Est a transmis la liste des courriels des départements et
-  demandé leur ajout sur la carte ; le propriétaire a accepté explicitement (carte de l'Est seulement, adresse
-  générale pour les secteurs absents de la liste). Fait le 14 oct. : `responsableCourriel` des 31 secteurs de
-  `data-etablissements.json` (politique `afficherResponsableCourriel: true`), exception
-  `REGIONS_COURRIELS_SECTEURS_CARTE` de `masquer-courriels.js`, garde-fou `verifier-fuites-etablissements.js`
-  (`contexteAutoriseEst`) qui permet ces adresses dans `data-etablissements.json` seulement et les interdit
-  toujours dans les pages du site. Sur la carte, le contact d'un secteur montre le nom et l'adresse.
+- Courriels de recrutement (22 déc. 2026, demande du propriétaire) : plus aucune adresse individuelle, ni sur les
+  cartes, ni sur le site, ni dans les fichiers de données du dépôt (public). Le contact de chaque clinique et de
+  chaque secteur est l'adresse générale de son territoire, `COURRIELS_RECRUTEMENT` dans
+  `scripts/masquer-courriels.js` (seul endroit à modifier si une adresse change) : Est `recrutement.md.cisssme16@…`,
+  Centre `dmsp.cisssmc16@…` (page « Médecins » de nousrecrutons.ca), Ouest `recrutement_omnis.cisssmo16@…`.
+  `contactsGeneraux` la pose dans tout ce qui est publié, même si une adresse individuelle revenait dans les données.
+  Les noms des responsables restent affichés. Exceptions : `contact@trouvetaclinique.ca` et les contacts retirés
+  (`contactMasque`), qui restent vides. Vérifié par `scripts/test-courriels-masques.cjs`. Remplace les décisions du
+  8 au 14 oct. (courriels de l'Est sur la carte) : ne plus lancer `scripts/restaurer-courriels.js`, et ne remettre
+  aucune adresse individuelle, reçue par le formulaire ou autrement, sans l'accord explicite du propriétaire.
 - Audit des données sensibles (9 oct. 2026, décisions du propriétaire) : numéros de téléphone des textes
   libres remplacés par « À venir » sauf la ligne principale d'une clinique (« Téléphone : … »), dans le
   même filtre (`PUBLIER_TELEPHONES = false`) ; JSON publiés sans fiches masquées (`visible: false`), sans

@@ -1,46 +1,30 @@
 'use strict';
-/* Courriels retirés du site le 8 oct. 2026, « jusqu'à nouvel ordre » (scripts/masquer-courriels.js).
-   Le test lit les fichiers tels qu'ils sont publiés (liste blanche de preparer-apercu.js, JSON de
-   données filtrés par donneesPubliques) : un export du classeur qui remettrait des courriels dans
-   data.json ne bloque donc pas le robot, mais une page ou un fichier publié qui en afficherait un,
-   oui. Adresses permises : celle du site et les deux adresses génériques de recrutement des CISSS
-   (Est : fiches de l'Est et page PTEM ; Ouest : page PTEM), décision du 10 oct. 2026.
-   Les tests suivent les interrupteurs PUBLIER_COURRIELS_SITE et PUBLIER_COURRIELS_CARTE : le jour où
-   le propriétaire donne son accord pour réafficher les courriels sur la carte, mettre
-   PUBLIER_COURRIELS_CARTE à true suffit, aucun test ne bloque (voir CLAUDE.md).
-   13 oct. 2026 (accord du propriétaire) : les cliniques des régions de REGIONS_COURRIELS_CARTE (l'Est)
-   gardent leurs courriels dans les JSON publiés ; tout le reste des données et toutes les pages du
-   site restent vérifiés comme avant. 14 oct. 2026 : seule la carte de l'Est les affiche. */
+/* Courriels des fichiers publiés (scripts/masquer-courriels.js). Le test lit les fichiers tels qu'ils
+   sont publiés (liste blanche de preparer-apercu.js, JSON filtrés par donneesPubliques).
+   22 déc. 2026 (demande du propriétaire) : plus aucune adresse individuelle, ni sur les cartes ni sur
+   le site. Adresses permises : celle du site et l'adresse générale de recrutement de chaque
+   territoire (COURRIELS_RECRUTEMENT). */
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('fs');
 const path = require('path');
 const {
-  PUBLIER_COURRIELS_SITE, PUBLIER_COURRIELS_CARTE, REGIONS_COURRIELS_CARTE, REGIONS_COURRIELS_SECTEURS_CARTE, A_VENIR, masquer, masquerCourriels, masquerTexte,
+  PUBLIER_COURRIELS_SITE, PUBLIER_COURRIELS_CARTE, COURRIELS_RECRUTEMENT, A_VENIR, contactsGeneraux, masquer, masquerCourriels, masquerTexte,
   contientCourriel
 } = require('./masquer-courriels.js');
 const { lister, donneesPubliques, FICHIERS_DONNEES, RACINE } = require('./preparer-apercu.js');
 
 const COURRIEL_CISSS_EST = 'recrutement.md.cisssme16@ssss.gouv.qc.ca';
+const COURRIEL_CISSS_CENTRE = 'dmsp.cisssmc16@ssss.gouv.qc.ca';
 const COURRIEL_CISSS_OUEST = 'recrutement_omnis.cisssmo16@ssss.gouv.qc.ca';
-const PERMISES = new Set(['contact@trouvetaclinique.ca', COURRIEL_CISSS_EST, COURRIEL_CISSS_OUEST]);
-const PAGES_CARTES = new Set(['monteregie-est/index.html', 'monteregie/index.html']);
+const PERMISES = new Set(['contact@trouvetaclinique.ca', COURRIEL_CISSS_EST, COURRIEL_CISSS_CENTRE, COURRIEL_CISSS_OUEST]);
 const RE_COURRIEL = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g;
 const TEXTE = /\.(html|json|js|xml|txt|webmanifest|css|csv|md)$/i;
-const regionPubliee = c => REGIONS_COURRIELS_CARTE.includes(c && c.region);
-const secteursPublies = d => REGIONS_COURRIELS_SECTEURS_CARTE.includes(d && d.regionApplication);
-/* JSON publié sans les cliniques ni les secteurs dont les courriels sont permis sur les cartes. */
-function publieHorsExceptions(texte) {
-  const json = JSON.parse(donneesPubliques(texte));
-  if (Array.isArray(json.cliniques)) json.cliniques = json.cliniques.filter(c => !regionPubliee(c));
-  if (Array.isArray(json.secteurs) && secteursPublies(json)) json.secteurs = [];
-  return JSON.stringify(json, null, 2);
-}
 
 test('interrupteurs des courriels : site et carte réglés séparément', () => {
   assert.equal(typeof PUBLIER_COURRIELS_SITE, 'boolean');
   assert.equal(typeof PUBLIER_COURRIELS_CARTE, 'boolean');
-  assert.ok(Array.isArray(REGIONS_COURRIELS_CARTE) && REGIONS_COURRIELS_CARTE.every(r => typeof r === 'string'));
+  assert.deepEqual({ ...COURRIELS_RECRUTEMENT }, { Est: COURRIEL_CISSS_EST, Centre: COURRIEL_CISSS_CENTRE, Ouest: COURRIEL_CISSS_OUEST });
 });
 
 test('masquerCourriels : chaque champ reçoit la bonne valeur', () => {
@@ -75,14 +59,12 @@ test('masquerCourriels : chaque champ reçoit la bonne valeur', () => {
   assert.equal(masquer(avant, '', true).cliniques[0].personneRessource, 'prenom.nom@gmail.com', 'interrupteur ouvert : courriel gardé');
 });
 
-test('aucun fichier publié ne contient d’autre courriel que ceux permis (selon les interrupteurs)', () => {
+test('aucun fichier publié ne contient d’autre courriel que ceux permis, cartes comprises', () => {
   const trouves = [];
   for (const fichier of lister(RACINE)) {
     if (!TEXTE.test(fichier)) continue;
-    const cote = FICHIERS_DONNEES.has(fichier) || PAGES_CARTES.has(fichier) ? PUBLIER_COURRIELS_CARTE : PUBLIER_COURRIELS_SITE;
-    if (cote) continue;
     let texte = fs.readFileSync(path.join(RACINE, fichier), 'utf8');
-    if (FICHIERS_DONNEES.has(fichier)) texte = publieHorsExceptions(texte);
+    if (FICHIERS_DONNEES.has(fichier)) texte = donneesPubliques(texte);
     for (const m of texte.match(RE_COURRIEL) || []) {
       const adresse = m.toLowerCase();
       if (PERMISES.has(adresse) || /\.(png|jpe?g|webp|svg|gif|js|css)$/.test(adresse)) continue;
@@ -92,11 +74,22 @@ test('aucun fichier publié ne contient d’autre courriel que ceux permis (selo
   assert.deepEqual(trouves, []);
 });
 
-test('les JSON publiés ne gardent aucun courriel, même si data.json en recevait', { skip: PUBLIER_COURRIELS_CARTE && 'courriels réaffichés sur la carte' }, () => {
+/* Le dépôt est public : les fichiers de données eux-mêmes n'ont plus d'adresse individuelle. */
+test('données du dépôt : adresses générales seulement', () => {
+  for (const fichier of FICHIERS_DONNEES) {
+    const autres = (fs.readFileSync(path.join(RACINE, fichier), 'utf8').match(RE_COURRIEL) || []).filter(m => !PERMISES.has(m.toLowerCase()));
+    assert.equal(autres.length, 0, `${fichier} : ${autres.length} adresse(s) individuelle(s)`);
+  }
+});
+
+test('les JSON publiés ne gardent aucune adresse individuelle, même si les données en recevaient', () => {
   for (const fichier of FICHIERS_DONNEES) {
     const brut = JSON.parse(fs.readFileSync(path.join(RACINE, fichier), 'utf8'));
-    if (brut.cliniques) brut.cliniques.find(c => !regionPubliee(c)).personneRessource = 'quelquun@gmail.com';
-    if (brut.secteurs && !secteursPublies(brut)) brut.secteurs[0].recrutement = { responsableCourriel: 'quelquun@gmail.com' };
+    for (const c of brut.cliniques || []) c.personneRessource = 'quelquun@gmail.com';
+    for (const s of brut.secteurs || []) {
+      if ('responsableCourriel' in (s.recrutement || {})) s.recrutement.responsableCourriel = 'quelquun@gmail.com';
+      else s.responsableCourriel = 'quelquun@gmail.com';
+    }
     brut.meta = { ...(brut.meta || {}), note: 'Écrire à quelquun@gmail.com' };
     const publie = donneesPubliques(JSON.stringify(brut));
     assert.doesNotMatch(publie, /quelquun@gmail\.com/, fichier);
@@ -198,7 +191,7 @@ test('export du classeur (PTEM2027_v2.gs) : courriels et numéros personnels rem
 });
 
 /* 10 oct. 2026 (décision du propriétaire) : adresse du recrutement médical du CISSS de la
-   Montérégie-Est sur les fiches de l'Est du site ; la carte n'est pas touchée. */
+   Montérégie-Est sur les fiches de l'Est du site. */
 test('Est : adresse du recrutement médical du CISSS sur toutes les fiches de cliniques et d’établissements', () => {
   /* Toutes les fiches de cliniques de l'Est (les GMF-U, dont la page renvoie vers leur fiche
      d'établissement, sont vérifiées avec les établissements ci-dessous). */
@@ -217,68 +210,35 @@ test('Est : adresse du recrutement médical du CISSS sur toutes les fiches de cl
   for (const ligne of etabs) assert.ok(ligne.includes(`mailto:${COURRIEL_CISSS_EST}`) && !ligne.includes(A_VENIR), ligne);
   const ptem = fs.readFileSync(path.join(RACINE, 'monteregie-est/ptem/index.html'), 'utf8');
   assert.ok(ptem.includes(`mailto:${COURRIEL_CISSS_EST}`) && ptem.includes(`mailto:${COURRIEL_CISSS_OUEST}`), 'page PTEM');
-  if (!PUBLIER_COURRIELS_CARTE) {
-    for (const fichier of FICHIERS_DONNEES) {
-      assert.doesNotMatch(publieHorsExceptions(fs.readFileSync(path.join(RACINE, fichier), 'utf8')), /@ssss\.gouv\.qc\.ca/, `${fichier} : la carte reste sans courriel`);
-    }
+});
+
+/* 22 déc. 2026 (demande du propriétaire) : le contact de chaque clinique et de chaque secteur est
+   l'adresse générale de recrutement de son territoire. */
+test('cartes : adresse générale du territoire pour chaque clinique et chaque secteur', () => {
+  const lire = f => JSON.parse(donneesPubliques(fs.readFileSync(path.join(RACINE, f), 'utf8')));
+  const { cliniques } = lire('data.json');
+  assert.ok(cliniques.length > 50);
+  for (const c of cliniques) assert.equal(c.personneRessource, COURRIELS_RECRUTEMENT[c.region], `clinique ${c.id}`);
+  for (const s of lire('data-etablissements.json').secteurs) assert.equal(s.responsableCourriel, COURRIEL_CISSS_EST, s.id);
+  for (const s of lire('data-etablissements-centre.json').secteurs) {
+    assert.equal(s.recrutement.responsableCourriel, s.recrutement.contactMasque ? '' : COURRIEL_CISSS_CENTRE, s.id);
   }
 });
 
-/* 13 oct. 2026 (accord du propriétaire) : courriels des responsables du recrutement réaffichés pour
-   les cliniques de l'Est, sur les deux cartes ; Centre et Ouest gardent « À venir ». Le test compte
-   les fiches, il n'écrit aucune adresse. */
-test('cartes : courriels des cliniques de l’Est publiés, aucun pour les autres régions', () => {
-  const data = JSON.parse(donneesPubliques(fs.readFileSync(path.join(RACINE, 'data.json'), 'utf8')));
-  const avec = c => contientCourriel(JSON.stringify(c));
-  const est = data.cliniques.filter(regionPubliee);
-  const autres = data.cliniques.filter(c => !regionPubliee(c));
-  assert.ok(est.filter(avec).length >= 20, `${est.filter(avec).length} cliniques de l'Est avec un courriel publié`);
-  assert.deepEqual(autres.filter(avec).map(c => c.id), [], 'cliniques hors Est avec un courriel publié');
-  const injecte = masquer({ cliniques: [{ region: 'Est', personneRessource: 'a@exemple.ca' }] }, '', false);
-  assert.equal(injecte.cliniques[0].personneRessource, A_VENIR, 'masquer seul ne connaît pas l’exception');
-  const { masquerPourCarte } = require('./masquer-courriels.js');
-  const carte = masquerPourCarte({ annonce: { lien: 'mailto:b@exemple.ca' }, cliniques: [
-    { region: 'Est', personneRessource: 'a@exemple.ca' }, { region: 'Centre', personneRessource: 'c@exemple.ca' },
-    { region: 'Est', personneRessource: 'd@exemple.ca', contactMasque: true }] });
-  assert.equal(carte.cliniques[0].personneRessource, PUBLIER_COURRIELS_CARTE || regionPubliee({ region: 'Est' }) ? 'a@exemple.ca' : A_VENIR);
-  assert.equal(carte.cliniques[1].personneRessource, PUBLIER_COURRIELS_CARTE ? 'c@exemple.ca' : A_VENIR);
-  assert.equal(carte.cliniques[2].personneRessource, '', 'contactMasque l’emporte toujours');
-  assert.equal(carte.annonce.lien, PUBLIER_COURRIELS_CARTE ? 'mailto:b@exemple.ca' : '', 'annonce : interrupteur général');
-  assert.deepEqual(Object.keys(carte), ['annonce', 'cliniques'], 'ordre des clés gardé');
+test('contactsGeneraux : contact masqué respecté, original intact', () => {
+  const avant = { cliniques: [{ region: 'Ouest', personneRessource: 'a@exemple.ca' }, { region: 'Est' },
+    { region: 'Centre', personneRessource: '', contactMasque: true }] };
+  const apres = contactsGeneraux(avant);
+  assert.deepEqual(apres.cliniques.map(c => c.personneRessource), [COURRIEL_CISSS_OUEST, COURRIEL_CISSS_EST, '']);
+  assert.equal(avant.cliniques[0].personneRessource, 'a@exemple.ca');
 });
 
-/* 14 oct. 2026 (choix du propriétaire) : les courriels des responsables de l'Est s'affichent sur la
-   carte de l'Est seulement. La carte /monteregie/ remplace, au chargement des données, ceux des
-   cliniques et des secteurs de l'Est par l'adresse générale du recrutement de l'Est. */
-test('carte /monteregie/ : adresse générale du recrutement pour les contacts de l’Est', () => {
-  const mtg = fs.readFileSync(path.join(RACINE, 'monteregie/index.html'), 'utf8');
-  const est = fs.readFileSync(path.join(RACINE, 'monteregie-est/index.html'), 'utf8');
-  assert.ok(mtg.includes(`const COURRIEL_RECRUTEMENT_EST = '${COURRIEL_CISSS_EST}';`));
-  assert.match(mtg, /initData\(courrielsGenerauxEst\(data\), fusionnerEtablissements\(etabEst, etabCentre\)\)/);
-  assert.match(mtg, /if \(c\.region === 'Est' && !c\.contactMasque\) c\.personneRessource = COURRIEL_RECRUTEMENT_EST;/);
-  assert.match(mtg, /sec\.responsableCourriel = COURRIEL_RECRUTEMENT_EST;/);
-  assert.doesNotMatch(est, /courrielsGenerauxEst|COURRIEL_RECRUTEMENT_EST/, 'la carte de l’Est garde les courriels');
-});
-
-/* 14 oct. 2026 (accord explicite du propriétaire) : courriels des départements de l'Est, transmis
-   par le recrutement médical de Santé Québec Montérégie-Est, publiés dans les données de la carte.
-   Les fiches du site gardent l'adresse générale (test plus haut). Le test compte, sans écrire
-   d'adresse. */
-test('carte de l’Est : courriels des secteurs de l’Est publiés, aucun pour le Centre', () => {
-  const est = JSON.parse(donneesPubliques(fs.readFileSync(path.join(RACINE, 'data-etablissements.json'), 'utf8')));
-  const centre = JSON.parse(donneesPubliques(fs.readFileSync(path.join(RACINE, 'data-etablissements-centre.json'), 'utf8')));
-  assert.equal(est.regionApplication, 'Est');
-  assert.equal(est.meta.politiqueAffichage.afficherResponsableCourriel, true);
-  const avec = est.secteurs.filter(s => contientCourriel(s.responsableCourriel || ''));
-  assert.equal(avec.length, est.secteurs.length, 'chaque secteur de l’Est a une adresse');
-  const generale = avec.filter(s => s.responsableCourriel === COURRIEL_CISSS_EST).length;
-  assert.ok(generale >= 1 && generale < avec.length / 2, `${generale} secteurs à l’adresse générale`);
-  assert.doesNotMatch(JSON.stringify(est.installations), /@/, 'installations sans courriel');
-  assert.doesNotMatch(JSON.stringify(centre.secteurs), /@/, 'secteurs du Centre sans courriel');
-  const { masquerPourCarte } = require('./masquer-courriels.js');
-  const essai = masquerPourCarte({ regionApplication: 'Est', meta: { note: 'a@exemple.ca' },
-    secteurs: [{ responsableCourriel: 'b@exemple.ca' }, { responsableCourriel: 'c@exemple.ca', contactMasque: true }] });
-  assert.equal(essai.secteurs[0].responsableCourriel, 'b@exemple.ca');
-  assert.equal(essai.secteurs[1].responsableCourriel, '', 'contactMasque l’emporte toujours');
-  assert.doesNotMatch(JSON.stringify(essai.meta), /a@exemple\.ca/, 'le reste du fichier reste masqué');
+test('fiches du Centre et de l’Ouest : adresse générale de leur territoire, jamais « À venir »', () => {
+  for (const [dossier, adresse] of [['monteregie-centre', COURRIEL_CISSS_CENTRE], ['monteregie-ouest', COURRIEL_CISSS_OUEST]]) {
+    const base = path.join(RACINE, dossier, 'cliniques');
+    const lignes = fs.readdirSync(base).map(d => path.join(base, d, 'index.html')).filter(f => fs.existsSync(f))
+      .flatMap(f => fs.readFileSync(f, 'utf8').match(/<dt>Contact recrutement<\/dt><dd>.*?<\/dd>/g) || []);
+    assert.ok(lignes.length > 10, `${dossier} : ${lignes.length}`);
+    for (const l of lignes) assert.ok(l.includes(`mailto:${adresse}`) && !l.includes(A_VENIR), l);
+  }
 });

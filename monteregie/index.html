@@ -5049,19 +5049,7 @@ function initData(data, etabData) {
   // (fitToData ci-dessus).
 }
 
-/* Courriels des responsables de l'Est : sur la carte de l'Est seulement (14 oct. 2026, choix du
-   propriétaire). Ici, comme sur les fiches du site, l'adresse générale du recrutement de l'Est. */
-const COURRIEL_RECRUTEMENT_EST = 'recrutement.md.cisssme16@ssss.gouv.qc.ca';
-function courrielsGenerauxEst(data) {
-  ((data && data.cliniques) || []).forEach(c => {
-    if (c.region === 'Est' && !c.contactMasque) c.personneRessource = COURRIEL_RECRUTEMENT_EST;
-  });
-  return data;
-}
 function fusionnerEtablissements(estData, centreData) {
-  ((estData && estData.secteurs) || []).forEach(sec => {
-    if (!sec.contactMasque && !(sec.recrutement || {}).contactMasque) sec.responsableCourriel = COURRIEL_RECRUTEMENT_EST;
-  });
   const lots = [estData, centreData].filter(Boolean);
   const installations = [];
   const secteurs = [];
@@ -5086,7 +5074,7 @@ fetch('../data.json', { cache: 'no-cache' })
     chargerJsonCarte('../data-etablissements.json'),
     chargerJsonCarte('../data-etablissements-centre.json')
   ]))
-  .then(([data, etabEst, etabCentre]) => initData(courrielsGenerauxEst(data), fusionnerEtablissements(etabEst, etabCentre)))
+  .then(([data, etabEst, etabCentre]) => initData(data, fusionnerEtablissements(etabEst, etabCentre)))
   .catch(err => {
     console.error('Chargement des données impossible :', err);
     const el = document.getElementById('maj-date');

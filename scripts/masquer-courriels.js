@@ -9,29 +9,21 @@
  *   - preparer-apercu.js et preparer-pages-production.js, sur les fichiers JSON publiés
  *     (data.json, data-etablissements*.json), que les cartes lisent dans le navigateur.
  *
- * Règles :
- *   - personneRessource contenant un courriel   → « À venir » (affiché tel quel sur la carte) ;
- *   - champ dont le nom finit par « courriel »  → vidé (responsableCourriel, evenement.courriel) ;
+ * Contacts de recrutement (22 déc. 2026, demande du propriétaire) : plus aucune adresse individuelle,
+ * ni sur les cartes ni sur le site. Le contact de chaque clinique et de chaque secteur est l'adresse
+ * générale de recrutement de son territoire (COURRIELS_RECRUTEMENT), posée par contactsGeneraux dans
+ * tout ce qui est publié, même si une adresse individuelle revenait dans les données.
+ *
+ * Règles pour le reste :
+ *   - champ dont le nom finit par « courriel »  → vidé (evenement.courriel) ;
  *   - champ « lien » en mailto:                  → vidé (inscription par courriel d'une annonce) ;
  *   - tout autre texte (infos, etc.)             → chaque adresse remplacée par « À venir ».
- * L'adresse du site (contact@trouvetaclinique.ca) n'est jamais touchée.
+ * L'adresse du site (contact@trouvetaclinique.ca) et les adresses générales ne sont jamais touchées.
  *
- * Deux interrupteurs réglés séparément (10 oct. 2026) :
+ * Deux interrupteurs pour ce reste, réglés séparément (10 oct. 2026) :
  *   - PUBLIER_COURRIELS_SITE : pages générées par generer-pages-seo.js (masquerCourriels) ;
  *   - PUBLIER_COURRIELS_CARTE : JSON publiés que lisent les cartes et pages des cartes
  *     (masquerPourCarte : donneesPubliques de preparer-apercu.js, publier-regions.js).
- * Pour réafficher les courriels des responsables sur la carte, voir CLAUDE.md (« Réafficher les
- * courriels sur la carte »). Les fiches de l'Est affichent de toute façon l'adresse du CISSS.
- *
- * Exception par région (13 oct. 2026, accord du propriétaire) : les cliniques des régions de
- * REGIONS_COURRIELS_CARTE gardent leurs courriels dans les JSON publiés. Depuis le 14 oct. 2026, seule
- * la carte de l'Est les affiche : la carte /monteregie/ montre l'adresse générale du recrutement de
- * l'Est (courrielsGenerauxEst, generer-carte-sq-complete.js). Depuis le 14 oct. 2026 aussi, les
- * secteurs d'établissement des fichiers dont la région (regionApplication) est dans
- * REGIONS_COURRIELS_SECTEURS_CARTE gardent leurs courriels (courriels des départements, à la
- * demande du recrutement médical de Santé Québec Montérégie-Est, accord explicite du propriétaire).
- * Le reste (cliniques des autres régions, établissements, annonce) suit PUBLIER_COURRIELS_CARTE, et
- * les pages du site suivent PUBLIER_COURRIELS_SITE.
  *
  * Contacts retirés à la demande de la personne (9 oct. 2026) : un objet qui porte
  * « contactMasque: true » (le même objet que le nom, p. ex. « recrutement » d'un secteur du
@@ -47,11 +39,16 @@
  */
 const PUBLIER_COURRIELS_SITE = false;
 const PUBLIER_COURRIELS_CARTE = false;
-const REGIONS_COURRIELS_CARTE = Object.freeze(['Est']);
-const REGIONS_COURRIELS_SECTEURS_CARTE = Object.freeze(['Est']);
+/* Adresses générales publiées par chaque établissement. Centre : page « Médecins » de
+   nousrecrutons.ca (Santé Québec Montérégie-Centre). */
+const COURRIELS_RECRUTEMENT = Object.freeze({
+  Est: 'recrutement.md.cisssme16@ssss.gouv.qc.ca',
+  Centre: 'dmsp.cisssmc16@ssss.gouv.qc.ca',
+  Ouest: 'recrutement_omnis.cisssmo16@ssss.gouv.qc.ca'
+});
 const PUBLIER_TELEPHONES = false;
 const A_VENIR = 'À venir';
-const EXEMPTES = new Set(['contact@trouvetaclinique.ca']);
+const EXEMPTES = new Set(['contact@trouvetaclinique.ca', ...Object.values(COURRIELS_RECRUTEMENT)]);
 const RE_COURRIEL = /(?:mailto:)?[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g;
 const CHAMPS_CONTACT = ['responsableNom', 'responsableCourriel', 'personneRessource', 'telephone'];
 const RE_TELEPHONE = /(?:\+?1[\s.-]?)?\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}(?:\s*(?:poste|p\.|ext\.?)\s*\d{1,5})?/g;
@@ -100,32 +97,45 @@ function masquer(valeur, cle, publierCourriels) {
   return valeur;
 }
 
-/* Pages du site (generer-pages-seo.js). */
-function masquerCourriels(valeur, cle = '') {
-  return masquer(valeur, cle, PUBLIER_COURRIELS_SITE);
+/* Contact de chaque clinique (personneRessource) et de chaque secteur d'établissement
+   (responsableCourriel) : adresse générale de son territoire. Un contact retiré à la demande de la
+   personne (contactMasque) reste vide. L'original n'est pas modifié. */
+function contactsGeneraux(donnees) {
+  if (!donnees || typeof donnees !== 'object' || Array.isArray(donnees)) return donnees;
+  const sortie = { ...donnees };
+  if (Array.isArray(donnees.cliniques)) {
+    sortie.cliniques = donnees.cliniques.map(c => {
+      const general = COURRIELS_RECRUTEMENT[c && c.region];
+      return general && c.contactMasque !== true ? { ...c, personneRessource: general } : c;
+    });
+  }
+  const general = COURRIELS_RECRUTEMENT[donnees.regionApplication];
+  if (general && Array.isArray(donnees.secteurs)) {
+    sortie.secteurs = donnees.secteurs.map(s => {
+      if (s.contactMasque === true || (s.recrutement || {}).contactMasque === true) return s;
+      /* Est : champ du secteur ; Centre : champ de « recrutement ». */
+      const dansRecrutement = !!s.recrutement && 'responsableCourriel' in s.recrutement;
+      const copie = { ...s };
+      if (dansRecrutement) copie.recrutement = { ...s.recrutement, responsableCourriel: general };
+      if (!dansRecrutement || 'responsableCourriel' in s) copie.responsableCourriel = general;
+      return copie;
+    });
+  }
+  return sortie;
 }
 
-/* JSON publiés lus par les cartes et pages des cartes (donneesPubliques, publier-regions.js).
-   Les cliniques des régions de REGIONS_COURRIELS_CARTE et les secteurs des fichiers d'établissements
-   des régions de REGIONS_COURRIELS_SECTEURS_CARTE gardent leurs courriels. */
+/* Pages du site (generer-pages-seo.js). */
+function masquerCourriels(valeur, cle = '') {
+  return masquer(contactsGeneraux(valeur), cle, PUBLIER_COURRIELS_SITE);
+}
+
+/* JSON publiés lus par les cartes et pages des cartes (donneesPubliques, publier-regions.js). */
 function masquerPourCarte(valeur) {
-  if (valeur && typeof valeur === 'object' && !Array.isArray(valeur) && Array.isArray(valeur.secteurs)
-    && !PUBLIER_COURRIELS_CARTE && REGIONS_COURRIELS_SECTEURS_CARTE.includes(valeur.regionApplication)) {
-    const sortie = masquer({ ...valeur, secteurs: [] }, '', false);
-    sortie.secteurs = valeur.secteurs.map(s => masquer(s, '', true));
-    return sortie;
-  }
-  if (valeur && typeof valeur === 'object' && !Array.isArray(valeur) && Array.isArray(valeur.cliniques)) {
-    const sortie = masquer({ ...valeur, cliniques: [] }, '', PUBLIER_COURRIELS_CARTE);
-    sortie.cliniques = valeur.cliniques.map(c =>
-      masquer(c, '', PUBLIER_COURRIELS_CARTE || REGIONS_COURRIELS_CARTE.includes(c && c.region)));
-    return sortie;
-  }
-  return masquer(valeur, '', PUBLIER_COURRIELS_CARTE);
+  return masquer(contactsGeneraux(valeur), '', PUBLIER_COURRIELS_CARTE);
 }
 
 module.exports = {
-  PUBLIER_COURRIELS_SITE, PUBLIER_COURRIELS_CARTE, REGIONS_COURRIELS_CARTE, REGIONS_COURRIELS_SECTEURS_CARTE, PUBLIER_TELEPHONES, A_VENIR, EXEMPTES, RE_COURRIEL,
-  RE_TELEPHONE, CHAMPS_CONTACT, contientCourriel, masquer, masquerCourriels, masquerPourCarte, masquerTexte,
+  PUBLIER_COURRIELS_SITE, PUBLIER_COURRIELS_CARTE, COURRIELS_RECRUTEMENT, PUBLIER_TELEPHONES, A_VENIR, EXEMPTES, RE_COURRIEL,
+  RE_TELEPHONE, CHAMPS_CONTACT, contientCourriel, contactsGeneraux, masquer, masquerCourriels, masquerPourCarte, masquerTexte,
   masquerTelephones
 };
