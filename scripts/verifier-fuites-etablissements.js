@@ -34,7 +34,7 @@ const SOURCE_TRAVAIL_ETABLISSEMENTS = /(^|[\\/])donnees-etablissements-source\.j
 
 const ADRESSES_PUBLIQUES_SITE = new Set([
   'contact@trouvetaclinique.ca',
-  'recrutement_omnis.cisssmo16@ssss.gouv.qc.ca'
+  ...Object.values(require('./masquer-courriels.js').COURRIELS_RECRUTEMENT)
 ]);
 
 const MOTIF_COURRIEL = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g;

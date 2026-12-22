@@ -1,5 +1,5 @@
 {
-  "miseAJour": "2026-11-08",
+  "miseAJour": "2026-12-22",
   "annonce": {
     "titre": "GMF-U des Montérégiennes",
     "texte": "**PORTES OUVERTES**\n**Jeudi 1er octobre 2026, de 18 h à 20 h**\n20-N, boulevard de Mortagne, Boucherville",
@@ -133,7 +133,7 @@
       "lat": 45.63115,
       "lng": -73.38804,
       "site": "http://www.gmfdupetitbois.ca/",
-      "personneRessource": "info@cliniquelareleve.ca",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dre Stéphanie Gervais",
       "dme": "Myle (Medfar Solutions)",
       "horaire": {
@@ -187,7 +187,7 @@
       "lat": 45.522551,
       "lng": -73.512763,
       "site": "https://cliniquecamu.ca/",
-      "personneRessource": "badr.jouwad.gmf16@ssss.gouv.qc.ca",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dre Hadj Omar",
       "dme": "Myle (Medfar Solutions)",
       "horaire": {
@@ -237,7 +237,7 @@
       "lat": 45.53628,
       "lng": -73.45844,
       "site": "https://www.santemonteregie.qc.ca/installations/clsc-simonne-monet-chartrand",
-      "personneRessource": "angela.leach.orts.med@ssss.gouv.qc.ca",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dre Angela Leach Orts",
       "dme": "Medesync (Telus)",
       "horaire": {
@@ -291,7 +291,7 @@
       "lat": 45.527516,
       "lng": -73.483193,
       "site": "https://www.santemonteregie.qc.ca/installations/clsc-de-longueuil-ouest",
-      "personneRessource": "angela.leach.orts.med@ssss.gouv.qc.ca",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dre Angela Leach Orts",
       "dme": "Medesync (Telus)",
       "horaire": {
@@ -344,7 +344,7 @@
       "lat": 45.65728,
       "lng": -73.423218,
       "site": "https://sante.gouv.qc.ca/repertoire-ressources/ressource/?nofiche=33194",
-      "personneRessource": "annie.chagnon.med@ssss.gouv.qc.ca",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dre Annie Chagnon",
       "dme": "À compléter",
       "horaire": {
@@ -396,7 +396,7 @@
       "lat": 45.540442,
       "lng": -73.456062,
       "site": "https://macliniquepierreboucher.ca/",
-      "personneRessource": "andre.bernikoff.med@ssss.gouv.qc.ca",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dr André Berdnikoff",
       "dme": "Medesync (Telus)",
       "horaire": {
@@ -449,7 +449,7 @@
       "lat": 45.568534,
       "lng": -73.447808,
       "site": "https://www.santemonteregie.qc.ca/installations/gmf-u-des-monteregiennes",
-      "personneRessource": "elise.ocarroll.med@ssss.gouv.qc.ca",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dre Elise O’Carroll",
       "dme": "Myle (Medfar Solutions)",
       "horaire": {
@@ -513,7 +513,7 @@
       "lat": 45.61173,
       "lng": -73.451706,
       "site": "https://www.gmfip.ca/",
-      "personneRessource": "lucie.brault.med@ssss.gouv.qc.ca",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dre Lucie Brault",
       "dme": "Myle (Medfar Solutions)",
       "horaire": {
@@ -565,7 +565,7 @@
       "lat": 45.68248,
       "lng": -73.43608,
       "site": "https://sante.gouv.qc.ca/repertoire-ressources/ressource/?nofiche=800180",
-      "personneRessource": "ignace.adah.med@ssss.gouv.qc.ca",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dr Ignace Adah",
       "dme": "Medesync (Telus)",
       "horaire": {
@@ -615,7 +615,7 @@
       "lat": 45.578188,
       "lng": -73.344655,
       "site": "https://gmfmd.ca",
-      "personneRessource": "mathilde.bourdua.med@ssss.gouv.qc.ca",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dre Mathilde Bourdua",
       "dme": "Myle (Medfar Solutions)",
       "horaire": {
@@ -668,7 +668,7 @@
       "lat": 45.58474,
       "lng": -73.32714,
       "site": "https://www.cliniquemedicalesaintejulie.ca/fr/",
-      "personneRessource": "gmfsainte-julie@outlook.com",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dre Kim Lévesque",
       "dme": "Medesync (Telus)",
       "horaire": {
@@ -720,7 +720,7 @@
       "lat": 45.590953,
       "lng": -73.199961,
       "site": "",
-      "personneRessource": "Claire.wadoux.med@ssss.gouv.qc.ca",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dre Claire Wadoux",
       "dme": "",
       "horaire": {
@@ -773,7 +773,7 @@
       "lat": 45.636887,
       "lng": -72.959969,
       "site": "",
-      "personneRessource": "julie.gagnon.med@ssss.gouv.qc.ca",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dre Julie Gagnon",
       "dme": "",
       "horaire": {
@@ -826,7 +826,7 @@
       "lat": 45.637442,
       "lng": -72.959092,
       "site": "",
-      "personneRessource": "philippe.imbeault.med@ssss.gouv.qc.ca",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dr Philippe Imbeault",
       "dme": "Myle (Medfar Solutions)",
       "horaire": {
@@ -878,7 +878,7 @@
       "lat": 45.646528,
       "lng": -72.953404,
       "site": "https://gmfmaska.com",
-      "personneRessource": "lena.wognin.med@ssss.gouv.qc.ca",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dre Lena Wognin",
       "dme": "Ofys",
       "horaire": {
@@ -930,7 +930,7 @@
       "lat": 45.784229,
       "lng": -73.160552,
       "site": "https://www.horizonclinique.com",
-      "personneRessource": "julie.lafrenaye.med@ssss.gouv.qc.ca",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dre Julie Lafrenaye",
       "dme": "Medesync (Telus)",
       "horaire": {
@@ -983,7 +983,7 @@
       "lat": 45.588271,
       "lng": -73.283206,
       "site": "",
-      "personneRessource": "elizabeth.dougherty.med@ssss.gouv.qc.ca",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dre Elizabeth Dougherty",
       "dme": "Medesync (Telus)",
       "horaire": {
@@ -1035,7 +1035,7 @@
       "lat": 45.563983,
       "lng": -73.205364,
       "site": "https://www.carrefourmedical.com/",
-      "personneRessource": "michel.beaudoin.med@ssss.gouv.qc.ca",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dr Michel Beaudoin",
       "dme": "Myle (Medfar Solutions)",
       "horaire": {
@@ -1087,7 +1087,7 @@
       "lat": 45.524871,
       "lng": -73.302459,
       "site": "https://centremedicalsaintbasile.org",
-      "personneRessource": "pierre-olivier.barrette.med@ssss.gouv.qc.ca",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dre Eliane Lemire",
       "dme": "Myle (Medfar Solutions)",
       "horaire": {
@@ -1139,7 +1139,7 @@
       "lat": 45.634383,
       "lng": -72.963842,
       "site": "https://gmflaframboise.ca",
-      "personneRessource": "josee-maude.lambert.med@ssss.gouv.qc.ca",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dre Josée-Maude Lambert",
       "dme": "Myle (Medfar Solutions)",
       "horaire": {
@@ -1191,7 +1191,7 @@
       "lat": 45.526285,
       "lng": -73.343315,
       "site": "https://cliniquemedicalelesentier.com",
-      "personneRessource": "sarah.bedard.med@ssss.gouv.qc.ca",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dre Sarah Bédard",
       "dme": "Myle (Medfar Solutions)",
       "horaire": {
@@ -1243,7 +1243,7 @@
       "lat": 45.644863,
       "lng": -72.570897,
       "site": "https://coopsanteacton.ca",
-      "personneRessource": "marilou.desmarais-noiseux.med@ssss.gouv.qc.ca",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dre Marilou Desmarais-Noiseaux",
       "dme": "Myle (Medfar Solutions)",
       "horaire": {
@@ -1295,7 +1295,7 @@
       "lat": 46.045153,
       "lng": -73.093733,
       "site": "",
-      "personneRessource": "mathieu.galfard.med@ssss.gouv.qc.ca",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dr Mathieu Galfard",
       "dme": "",
       "horaire": {
@@ -1348,7 +1348,7 @@
       "lat": 46.046109,
       "lng": -73.097161,
       "site": "https://cliniquemedicalesorel-tracy.ca",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "Omnimed",
       "horaire": {
         "Lundi": "8h30 – 16h30",
@@ -1402,7 +1402,7 @@
       "lat": 46.039998,
       "lng": -73.124233,
       "site": "https://gmfrichelieu.com",
-      "personneRessource": "claudia.morneau.med@ssss.gouv.qc.ca",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dre Claudia Morneau",
       "dme": "Medesync (Telus)",
       "horaire": {
@@ -1458,7 +1458,7 @@
       "lat": 45.547229,
       "lng": -73.502286,
       "site": "https://lautremaison.ca",
-      "personneRessource": "mariam-edith.colbert.med@ssss.gouv.qc.ca",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dre Mariam Colbert",
       "dme": "Myle (Medfar Solutions)",
       "horaire": {
@@ -1511,7 +1511,7 @@
       "lat": 45.400956,
       "lng": -73.540662,
       "site": "https://www.letraitdunion.ca/",
-      "personneRessource": "",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "Myle (Medfar Solutions)",
       "horaire": {
         "Lundi": "8h00 – 20h00",
@@ -1566,7 +1566,7 @@
       "lat": 45.34375,
       "lng": -73.764556,
       "site": "https://www.santemonteregie.qc.ca/installations/centre-de-services-ambulatoires-et-groupe-de-medecine-de-famille-universitaire",
-      "personneRessource": "",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "8h00 – 17h00",
@@ -1623,7 +1623,7 @@
       "lat": 45.327518,
       "lng": -73.73496,
       "site": "https://gmfmercier.ca/fr/",
-      "personneRessource": "",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "7h15 – 19h30",
@@ -1675,7 +1675,7 @@
       "lat": 45.193023,
       "lng": -73.412697,
       "site": "",
-      "personneRessource": "",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "8h00 – 16h00",
@@ -1724,7 +1724,7 @@
       "lat": 45.255751,
       "lng": -73.621217,
       "site": "",
-      "personneRessource": "",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "8h00 – 20h00",
@@ -1769,7 +1769,7 @@
       "lat": 45.358815,
       "lng": -73.718069,
       "site": "https://gmfrl.com/",
-      "personneRessource": "",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "Medesync (Telus)",
       "horaire": {
         "Lundi": "8h00 – 21h00",
@@ -1824,7 +1824,7 @@
       "lat": 45.375487,
       "lng": -73.567075,
       "site": "https://www.cliniquemedicalest-constant.com/",
-      "personneRessource": "",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "9h00 – 21h00",
@@ -1873,7 +1873,7 @@
       "lat": 45.384648,
       "lng": -73.587307,
       "site": "",
-      "personneRessource": "",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "9h00 – 17h00",
@@ -1923,7 +1923,7 @@
       "lat": 45.413567,
       "lng": -73.684708,
       "site": "https://kmhc.ca/",
-      "personneRessource": "",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "8h30 – 16h30",
@@ -1969,7 +1969,7 @@
       "lat": 45.502873,
       "lng": -73.427535,
       "site": "https://centremedicalst-hubert.ca/",
-      "personneRessource": "",
+      "personneRessource": "dmsp.cisssmc16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "7h00 – 18h00",
@@ -2015,7 +2015,7 @@
       "lat": 45.49414,
       "lng": -73.505119,
       "site": "https://www.santemonteregie.qc.ca/installations/gmf-u-charles-le-moyne",
-      "personneRessource": "",
+      "personneRessource": "dmsp.cisssmc16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "8h00 – 20h00",
@@ -2061,7 +2061,7 @@
       "lat": 45.498731,
       "lng": -73.48647,
       "site": "https://www.cliniqueazur.com/",
-      "personneRessource": "",
+      "personneRessource": "dmsp.cisssmc16@ssss.gouv.qc.ca",
       "dme": "Myle (Medfar Solutions)",
       "horaire": {
         "Lundi": "8h00 – 20h00",
@@ -2105,7 +2105,7 @@
       "lat": 45.478477,
       "lng": -73.465431,
       "site": "https://www.santemonteregie.qc.ca/installations/clsc-samuel-de-champlain",
-      "personneRessource": "",
+      "personneRessource": "dmsp.cisssmc16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "8h30 – 16h30",
@@ -2149,7 +2149,7 @@
       "lat": 45.446388,
       "lng": -73.43909,
       "site": "https://santedix30.com/",
-      "personneRessource": "",
+      "personneRessource": "dmsp.cisssmc16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "7h45 – 20h00",
@@ -2193,7 +2193,7 @@
       "lat": 45.496884,
       "lng": -73.484277,
       "site": "https://www.gmflacigogne.com/",
-      "personneRessource": "",
+      "personneRessource": "dmsp.cisssmc16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "8h00 – 20h30",
@@ -2238,7 +2238,7 @@
       "lat": 45.470827,
       "lng": -73.466114,
       "site": "https://clinique-lapiniere.ca/",
-      "personneRessource": "",
+      "personneRessource": "dmsp.cisssmc16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "8h00 – 20h30",
@@ -2284,7 +2284,7 @@
       "lat": 45.492247,
       "lng": -73.403085,
       "site": "https://www.santemonteregie.qc.ca/installations/gmf-u-de-saint-hubert",
-      "personneRessource": "",
+      "personneRessource": "dmsp.cisssmc16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "8h00 – 20h00",
@@ -2330,7 +2330,7 @@
       "lat": 45.30398,
       "lng": -73.237494,
       "site": "https://www.cmiberville.com/",
-      "personneRessource": "À venir",
+      "personneRessource": "dmsp.cisssmc16@ssss.gouv.qc.ca",
       "dme": "Medesync (Telus)",
       "horaire": {
         "Lundi": "8h00 – 17h00",
@@ -2384,7 +2384,7 @@
       "lat": 45.34011,
       "lng": -73.283997,
       "site": "https://enseignement-mc.ca/enseignement-et-recherche/les-gmf-u-groupes-de-medecine-familiale-universitaire/gmf-u-saint-jean-sur-richelieu/",
-      "personneRessource": "À venir",
+      "personneRessource": "dmsp.cisssmc16@ssss.gouv.qc.ca",
       "dme": "Medesync (Telus)",
       "horaire": {
         "Lundi": "8h00 – 20h00",
@@ -2444,7 +2444,7 @@
       "lat": 45.362116,
       "lng": -73.306479,
       "site": "https://www.cliniquemedicaleducoteau.ca/",
-      "personneRessource": "À venir",
+      "personneRessource": "dmsp.cisssmc16@ssss.gouv.qc.ca",
       "dme": "Medesync (Telus)",
       "horaire": {
         "Lundi": "8h00 – 21h00",
@@ -2497,7 +2497,7 @@
       "lat": 45.31035,
       "lng": -73.264862,
       "site": "https://www.medisoleil.com/",
-      "personneRessource": "À venir",
+      "personneRessource": "dmsp.cisssmc16@ssss.gouv.qc.ca",
       "dme": "Medesync (Telus)",
       "horaire": {},
       "personnel": {
@@ -2546,7 +2546,7 @@
       "lat": 45.443408,
       "lng": -73.302981,
       "site": "https://www.lacliniquefortchambly.com/",
-      "personneRessource": "À venir",
+      "personneRessource": "dmsp.cisssmc16@ssss.gouv.qc.ca",
       "dme": "Medesync (Telus)",
       "horaire": {
         "Lundi": "8h00 – 20h45",
@@ -2602,7 +2602,7 @@
       "lat": 45.318722,
       "lng": -73.264207,
       "site": "https://sante.gouv.qc.ca/repertoire-ressources/ressource/?nofiche=34989",
-      "personneRessource": "À venir",
+      "personneRessource": "dmsp.cisssmc16@ssss.gouv.qc.ca",
       "dme": "Myle (Medfar Solutions)",
       "horaire": {
         "Lundi": "8h00 – 20h00",
@@ -2652,7 +2652,7 @@
       "lat": 45.432177,
       "lng": -73.161912,
       "site": "https://cliniquemarieville.com/",
-      "personneRessource": "À venir",
+      "personneRessource": "dmsp.cisssmc16@ssss.gouv.qc.ca",
       "dme": "Medesync (Telus)",
       "horaire": {
         "Lundi": "8h00 – 20h00",
@@ -2709,7 +2709,7 @@
       "lat": 45.436544,
       "lng": -73.24467,
       "site": "",
-      "personneRessource": "À venir",
+      "personneRessource": "dmsp.cisssmc16@ssss.gouv.qc.ca",
       "dme": "Omnimed",
       "horaire": {
         "Lundi": "8h00 – 20h45",
@@ -2766,7 +2766,7 @@
       "lat": 45.408375,
       "lng": -73.002202,
       "site": "",
-      "personneRessource": "À venir",
+      "personneRessource": "dmsp.cisssmc16@ssss.gouv.qc.ca",
       "dme": "Omnimed",
       "horaire": {
         "Lundi": "8h00 – 16h00",
@@ -2816,7 +2816,7 @@
       "lat": 45.409078,
       "lng": -73.002991,
       "site": "https://sante.gouv.qc.ca/repertoire-ressources/ressource/?nofiche=116297",
-      "personneRessource": "À venir",
+      "personneRessource": "dmsp.cisssmc16@ssss.gouv.qc.ca",
       "dme": "Omnimed",
       "horaire": {
         "Lundi": "8h00 – 17h00",
@@ -2867,7 +2867,7 @@
       "lat": 45.277937,
       "lng": -73.256719,
       "site": "https://sante.gouv.qc.ca/repertoire-ressources/ressource/?nofiche=47617",
-      "personneRessource": "À venir",
+      "personneRessource": "dmsp.cisssmc16@ssss.gouv.qc.ca",
       "dme": "Myle (Medfar Solutions)",
       "horaire": {
         "Lundi": "8h00 – 20h30",
@@ -2921,7 +2921,7 @@
       "lat": 45.352316,
       "lng": -73.293606,
       "site": "https://cliniquestluc.com/",
-      "personneRessource": "À venir",
+      "personneRessource": "dmsp.cisssmc16@ssss.gouv.qc.ca",
       "dme": "Myle (Medfar Solutions)",
       "horaire": {
         "Lundi": "8h30 – 17h00",
@@ -2971,7 +2971,7 @@
       "alias": "Henryville CLSC Vallée-des-Forts VDF",
       "visible": true,
       "site": "https://www.santemonteregie.qc.ca/installations/clsc-de-henryville",
-      "personneRessource": "À venir",
+      "personneRessource": "dmsp.cisssmc16@ssss.gouv.qc.ca",
       "dme": "Medesync (Telus)",
       "horaire": {
         "Lundi": "9h00 – 12h00 / 13h00 – 17h00",
@@ -3022,7 +3022,7 @@
       "alias": "Coop santé Lac Champlain Venise-en-Québec Venise",
       "visible": true,
       "site": "https://coopsantelacchamplain.ca/",
-      "personneRessource": "À venir",
+      "personneRessource": "dmsp.cisssmc16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "8h00 – 16h30",
@@ -3077,7 +3077,7 @@
       "alias": "Coop Saint-Blaise St-Blaise santé",
       "visible": true,
       "site": "https://coopsantesaintblaise.com/",
-      "personneRessource": "À venir",
+      "personneRessource": "dmsp.cisssmc16@ssss.gouv.qc.ca",
       "dme": "Medesync (Telus)",
       "horaire": {
         "Lundi": "8h00 – 12h00 / 13h00 – 16h00",
@@ -3135,7 +3135,7 @@
       "lat": 45.398613,
       "lng": -73.57144,
       "site": "https://www.gmfcarrefoursante.ca/",
-      "personneRessource": "",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "Myle (Medfar Solutions)",
       "horaire": {},
       "personnel": {
@@ -3175,7 +3175,7 @@
       "lat": 45.187409,
       "lng": -73.4056,
       "site": "",
-      "personneRessource": "",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "Medesync (Telus)",
       "horaire": {},
       "personnel": {
@@ -3212,7 +3212,7 @@
       "lat": 45.301542,
       "lng": -73.68038,
       "site": "",
-      "personneRessource": "",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {},
       "personnel": {
@@ -3251,7 +3251,7 @@
       "lat": 45.362842,
       "lng": -73.713393,
       "site": "",
-      "personneRessource": "",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {},
       "personnel": {
@@ -3290,7 +3290,7 @@
       "lat": 45.357986,
       "lng": -73.737136,
       "site": "",
-      "personneRessource": "",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {},
       "personnel": {},
@@ -3328,7 +3328,7 @@
       "lat": 45.398179,
       "lng": -73.527425,
       "site": "",
-      "personneRessource": "",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "Myle (Medfar Solutions)",
       "horaire": {},
       "personnel": {
@@ -3370,7 +3370,7 @@
       "lat": 45.47632,
       "lng": -74.30447,
       "site": "https://sante.gouv.qc.ca/repertoire-ressources/ressource/?nofiche=36497",
-      "personneRessource": "À venir",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "Myle (Medfar Solutions)",
       "horaire": {
         "Lundi": "",
@@ -3422,7 +3422,7 @@
       "lat": 45.4758451,
       "lng": -74.2995497,
       "site": "https://sante.gouv.qc.ca/repertoire-ressources/ressource/?nofiche=1267",
-      "personneRessource": "À venir",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "",
@@ -3468,7 +3468,7 @@
       "lat": 45.45868,
       "lng": -74.14127,
       "site": "https://sante.gouv.qc.ca/en/repertoire-ressources/ressource/?nofiche=50729",
-      "personneRessource": "À venir",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "9h00 – 18h00",
@@ -3514,7 +3514,7 @@
       "lat": 45.3999252,
       "lng": -74.1352233,
       "site": "https://www.santesteangelique.ca/",
-      "personneRessource": "À venir",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "Myle (Medfar Solutions)",
       "horaire": {
         "Lundi": "8h00 – 18h30",
@@ -3567,7 +3567,7 @@
       "lat": 45.3942417,
       "lng": -74.0539194,
       "site": "https://www.santemonteregie.qc.ca/installations/centre-multiservices-de-sante-et-de-services-sociaux-de-vaudreuil-dorion",
-      "personneRessource": "À venir",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "",
@@ -3609,7 +3609,7 @@
       "lat": 45.3942417,
       "lng": -74.0539194,
       "site": "https://www.mcgill.ca/familymed/fr/formation/sites-denseignement/umf/gmf-u-de-vaudreuil-soulanges",
-      "personneRessource": "À venir",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "Myle (Medfar Solutions)",
       "horaire": {
         "Lundi": "",
@@ -3657,7 +3657,7 @@
       "lat": 45.37701,
       "lng": -74.02291,
       "site": "https://polycliniquemedicalevaudreuil.com/en/medical-clinic-gmf-vaudreuil-dorion/",
-      "personneRessource": "À venir",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "8h00 – 20h00",
@@ -3704,7 +3704,7 @@
       "lat": 45.3811,
       "lng": -73.99262,
       "site": "https://gmfpincourt.com/",
-      "personneRessource": "À venir",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "8h00 – 21h00",
@@ -3750,7 +3750,7 @@
       "lat": 45.40293,
       "lng": -74.03721,
       "site": "https://gmfdestroislacs.ca/",
-      "personneRessource": "À venir",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "Myle (Medfar Solutions)",
       "horaire": {
         "Lundi": "8h00 – 20h00",
@@ -3800,7 +3800,7 @@
       "lat": 45.2917019,
       "lng": -74.1755368,
       "site": "https://www.santemonteregie.qc.ca/installations/chsld-et-clsc-de-coteau-du-lac",
-      "personneRessource": "À venir",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "",
@@ -3842,7 +3842,7 @@
       "lat": 45.3002496,
       "lng": -74.2989667,
       "site": "https://www.santemonteregie.qc.ca/installations/clsc-et-groupe-de-medecine-de-famille-universitaire-de-saint-polycarpe",
-      "personneRessource": "À venir",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "Myle (Medfar Solutions)",
       "horaire": {
         "Lundi": "",
@@ -3888,7 +3888,7 @@
       "lat": 45.26616,
       "lng": -74.12666,
       "site": "https://www.havresante.com/",
-      "personneRessource": "À venir",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "8h00 – 17h00",
@@ -3938,7 +3938,7 @@
       "lat": 45.24261,
       "lng": -74.1257,
       "site": "https://medival.ca/",
-      "personneRessource": "À venir",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "8h00 – 18h00",
@@ -3988,7 +3988,7 @@
       "lat": 45.234626,
       "lng": -74.1198936,
       "site": "https://cmbatisseurs.com/",
-      "personneRessource": "À venir",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "Medfar",
       "horaire": {
         "Lundi": "8h00 – 21h00",
@@ -4038,7 +4038,7 @@
       "lat": 45.31349,
       "lng": -73.87598,
       "site": "https://beauharnoisensante.com/",
-      "personneRessource": "À venir",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "8h00 – 12h00 / 13h00 – 16h00",
@@ -4085,7 +4085,7 @@
       "lat": 45.26469,
       "lng": -74.13015,
       "site": "https://www.santemonteregie.qc.ca/installations/clsc-de-salaberry-de-valleyfield",
-      "personneRessource": "À venir",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "",
@@ -4127,7 +4127,7 @@
       "lat": 45.31451,
       "lng": -73.87746,
       "site": "https://www.santemonteregie.qc.ca/installations/clsc-de-beauharnois",
-      "personneRessource": "À venir",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "",
@@ -4169,7 +4169,7 @@
       "lat": 45.094037,
       "lng": -74.177756,
       "site": "https://complexedesantehuntingdon.ca/fr/centre-medical-huntingdon/",
-      "personneRessource": "À venir",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "Ofys",
       "horaire": {
         "Lundi": "8h30 – 18h00",
@@ -4216,7 +4216,7 @@
       "lat": 45.1188659,
       "lng": -73.9869003,
       "site": "https://ormstownmedicalclinic.com/",
-      "personneRessource": "À venir",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "Ofys",
       "horaire": {
         "Lundi": "8h00 – 18h00",
@@ -4265,7 +4265,7 @@
       "lat": 45.0888197,
       "lng": -74.1735774,
       "site": "https://www.santemonteregie.qc.ca/installations/clsc-de-huntingdon-huntingdon-clsc",
-      "personneRessource": "À venir",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "",
@@ -4307,7 +4307,7 @@
       "lat": 45.10563,
       "lng": -73.76236,
       "site": "https://www.santemonteregie.qc.ca/installations/clsc-de-saint-chrysostome",
-      "personneRessource": "À venir",
+      "personneRessource": "recrutement_omnis.cisssmo16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "",
@@ -4351,7 +4351,7 @@
       "lat": 46.0414439,
       "lng": -73.0928948,
       "site": "https://gmfrichelieu.com/",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "8 h 00 à 21 h 00",
@@ -4402,7 +4402,7 @@
       "lat": 46.03026,
       "lng": -73.07782,
       "site": "",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dr Christophe Haméon-Plante",
       "dme": "",
       "horaire": {
@@ -4454,7 +4454,7 @@
       "lat": 46.039998,
       "lng": -73.124233,
       "site": "",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dr François Godbout",
       "dme": "",
       "horaire": {
@@ -4504,7 +4504,7 @@
       "lat": 45.53861636,
       "lng": -73.20195385,
       "site": "",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "Non disponible",
@@ -4554,7 +4554,7 @@
       "lat": 45.5659167,
       "lng": -73.18286098,
       "site": "https://gmf-de-la-montagne-55.webself.net/accueil",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "Non disponible",
@@ -4604,7 +4604,7 @@
       "lat": 45.544817,
       "lng": -73.186103,
       "site": "",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "9 h 00 à 16 h 00",
@@ -4657,7 +4657,7 @@
       "lat": 45.5395916,
       "lng": -73.1899246,
       "site": "https://www.aucoeurdesvergers.com/",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Horaire": "Horaire variable, voir le calendrier de la clinique"
@@ -4701,7 +4701,7 @@
       "lat": 45.6278883,
       "lng": -72.9448598,
       "site": "https://grandgalop.ca/contact/",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "8 h à 16 h",
@@ -4753,7 +4753,7 @@
       "lat": 45.5681896,
       "lng": -73.2002602,
       "site": "",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "8 h 30 à 17 h 30",
@@ -4806,7 +4806,7 @@
       "lat": 45.6276089,
       "lng": -72.9522112,
       "site": "https://www.cliniquefusion.ca/",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dre Andréanne Turmel",
       "dme": "",
       "horaire": {
@@ -4857,7 +4857,7 @@
       "lat": 45.52312122,
       "lng": -73.30300383,
       "site": "https://garemed.ca/",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "8 h à 16 h",
@@ -4908,7 +4908,7 @@
       "lat": 45.650146,
       "lng": -72.570699,
       "site": "https://www.santemonteregie.qc.ca/installations/clsc-dacton-vale",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "8 h à 16 h",
@@ -4959,7 +4959,7 @@
       "lat": 45.52815602,
       "lng": -73.340855,
       "site": "https://www.santemonteregie.qc.ca/installations/clsc-de-saint-bruno-de-montarville",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "7 h à 12 h et 13 h à 16 h 30",
@@ -5011,7 +5011,7 @@
       "lat": 45.7709251,
       "lng": -72.9924717,
       "site": "https://www.santemonteregie.qc.ca/installations/clsc-de-saint-jude",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "Non disponible",
@@ -5063,7 +5063,7 @@
       "lat": 45.6253364,
       "lng": -72.9437437,
       "site": "https://www.santemonteregie.qc.ca/installations/clsc-des-cascades",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "8 h à 21 h",
@@ -5114,7 +5114,7 @@
       "lat": 45.566614,
       "lng": -73.188001,
       "site": "",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "8 h 30 à 16 h 30",
@@ -5166,7 +5166,7 @@
       "lat": 45.556186,
       "lng": -73.21089,
       "site": "",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dr Jean Charbonneau",
       "dme": "",
       "horaire": {
@@ -5218,7 +5218,7 @@
       "lat": 45.5430836,
       "lng": -73.2141083,
       "site": "https://www.gmfdelarive.ca/",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dre Léa Palardy",
       "dme": "",
       "horaire": {
@@ -5269,7 +5269,7 @@
       "lat": 45.5635395,
       "lng": -73.1970124,
       "site": "https://purecliniquemedicale.com/",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dre Stéphanie Perreault",
       "dme": "",
       "horaire": {
@@ -5321,7 +5321,7 @@
       "lat": 45.5929315,
       "lng": -73.2078053,
       "site": "",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "Non disponible",
@@ -5371,7 +5371,7 @@
       "lat": 45.5218056,
       "lng": -73.5120712,
       "site": "",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "10 h 00 à 17 h 00",
@@ -5425,7 +5425,7 @@
       "lat": 45.62914701,
       "lng": -73.45316202,
       "site": "",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "Non disponible",
@@ -5475,7 +5475,7 @@
       "lat": 45.522552,
       "lng": -73.51276297,
       "site": "",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "Non disponible",
@@ -5525,7 +5525,7 @@
       "lat": 45.522552,
       "lng": -73.51276297,
       "site": "",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "Non disponible",
@@ -5575,7 +5575,7 @@
       "lat": 45.5921455,
       "lng": -73.4343909,
       "site": "http://www.ssavardmd.qc.ca/",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "9 h 00 à 17 h 00",
@@ -5627,7 +5627,7 @@
       "lat": 45.53783,
       "lng": -73.462991,
       "site": "https://cliniquecmi.com/cliniques-physiotherapie/longueuil-physio/",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "7 h 30 à 19 h",
@@ -5680,7 +5680,7 @@
       "lat": 45.5242233,
       "lng": -73.4585977,
       "site": "https://cpsclg.org/contact/",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "8 h 30 à 16 h 30",
@@ -5731,7 +5731,7 @@
       "lat": 45.568273,
       "lng": -73.486343,
       "site": "https://www.lemedical.ca/",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dre Maryse Bergeron",
       "dme": "",
       "horaire": {
@@ -5781,7 +5781,7 @@
       "lat": 45.531145,
       "lng": -73.486518,
       "site": "",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "10 h 00 à 15 h 00",
@@ -5832,7 +5832,7 @@
       "lat": 45.52963359,
       "lng": -73.48302383,
       "site": "",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "Non disponible",
@@ -5882,7 +5882,7 @@
       "lat": 45.5266448,
       "lng": -73.4758428,
       "site": "",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "7 h 30 à 17 h 00",
@@ -5935,7 +5935,7 @@
       "lat": 45.77269307,
       "lng": -73.35120157,
       "site": "",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "Non disponible",
@@ -5985,7 +5985,7 @@
       "lat": 45.51799,
       "lng": -73.499871,
       "site": "",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dr Thien Hung Mac",
       "dme": "",
       "horaire": {
@@ -6038,7 +6038,7 @@
       "lat": 45.6028084,
       "lng": -73.4524535,
       "site": "https://www.santemonteregie.qc.ca/installations/clsc-de-boucherville",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "8 h 30 à 16 h 30",
@@ -6089,7 +6089,7 @@
       "lat": 45.8548528,
       "lng": -73.2435881,
       "site": "https://www.santemonteregie.qc.ca/installations/clsc-de-contrecoeur",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "Non disponible",
@@ -6140,7 +6140,7 @@
       "lat": 45.64297,
       "lng": -73.307081,
       "site": "https://www.santemonteregie.qc.ca/installations/clsc-de-saint-amable",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "8 h à 12 h et 13 h à 16 h",
@@ -6191,7 +6191,7 @@
       "lat": 45.5925449,
       "lng": -73.3363868,
       "site": "https://www.santemonteregie.qc.ca/installations/clsc-de-sainte-julie",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "8 h 30 à 12 h et 13 h à 16 h 30",
@@ -6242,7 +6242,7 @@
       "lat": 45.68248,
       "lng": -73.43608,
       "site": "https://www.santemonteregie.qc.ca/installations/clsc-de-varennes",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dre Josée Mercier",
       "dme": "",
       "horaire": {
@@ -6294,7 +6294,7 @@
       "lat": 45.7726931,
       "lng": -73.3512016,
       "site": "https://www.santemonteregie.qc.ca/installations/clsc-de-vercheres",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "Non disponible",
@@ -6345,7 +6345,7 @@
       "lat": 45.8517673,
       "lng": -73.2287796,
       "site": "https://physiocmi.net/",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "",
       "horaire": {
         "Lundi": "7 h 00 à 21 h 00",
@@ -6397,7 +6397,7 @@
       "lat": 45.5177749,
       "lng": -73.4546371,
       "site": "https://www.gmf3090.ca/accueil",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dr Paul Sader",
       "dme": "",
       "horaire": {
@@ -6450,7 +6450,7 @@
       "lat": 45.856522,
       "lng": -73.239115,
       "site": "https://www.gmfcontrecoeur.com/",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "responsableNom": "Dre Sophie Péloquin",
       "dme": "",
       "horaire": {
@@ -6501,7 +6501,7 @@
       "lat": 46.046109,
       "lng": -73.097161,
       "site": "https://cliniquemedicalesorel-tracy.ca",
-      "personneRessource": "",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "Omnimed",
       "horaire": {
         "Lundi": "8h30 – 16h30",
@@ -6555,7 +6555,7 @@
       "lat": 46.046109,
       "lng": -73.097161,
       "site": "https://cliniquemedicalesorel-tracy.ca",
-      "personneRessource": "emilie.boisvert.med@ssss.gouv.qc.ca",
+      "personneRessource": "recrutement.md.cisssme16@ssss.gouv.qc.ca",
       "dme": "Omnimed",
       "horaire": {
         "Lundi": "8h30 – 16h30",

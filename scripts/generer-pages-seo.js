@@ -38,7 +38,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { masquerCourriels, PUBLIER_COURRIELS_SITE, PUBLIER_COURRIELS_CARTE, REGIONS_COURRIELS_CARTE } = require('./masquer-courriels.js');
+const { masquerCourriels, PUBLIER_COURRIELS_SITE, PUBLIER_COURRIELS_CARTE, COURRIELS_RECRUTEMENT } = require('./masquer-courriels.js');
 
 const RACINE = path.join(__dirname, '..');
 const SITE = 'https://trouvetaclinique.ca';
@@ -427,16 +427,15 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
 
 /*
  * Publier ou non les courriels de recrutement sur les pages indexables et la carte.
- * Décision du 2 septembre 2026 : OUI. Depuis le 8 oct. 2026, les données sont filtrées par
- * masquer-courriels.js (adresses remplacées par « À venir ») : ce drapeau ne fait plus
- * qu'afficher la ligne « Contact recrutement », qui vaut donc « À venir ».
+ * Décision du 2 septembre 2026 : OUI. Depuis le 22 déc. 2026, masquer-courriels.js remplace chaque
+ * contact par l'adresse générale de recrutement du territoire : ce drapeau affiche cette ligne.
  */
 const PUBLIER_COURRIELS = true;
 /* Recrutement médical du CISSS de la Montérégie-Est (10 oct. 2026, décision du propriétaire) :
    adresse institutionnelle affichée sur toutes les fiches de cliniques de l'Est, qu'elles recrutent
-   ou non, et sur les fiches d'établissements de l'Est à la place de « À venir ». Elle ne passe pas
-   par les données : la carte n'est pas touchée. */
-const COURRIEL_RECRUTEMENT_EST = 'recrutement.md.cisssme16@ssss.gouv.qc.ca';
+   ou non, et sur les fiches d'établissements de l'Est. Depuis le 22 déc. 2026, chaque territoire a la
+   sienne, sur les cartes aussi (COURRIELS_RECRUTEMENT, masquer-courriels.js). */
+const COURRIEL_RECRUTEMENT_EST = COURRIELS_RECRUTEMENT.Est;
 const LIBELLE_RECRUTEMENT_EST = 'recrutement médical du CISSS de la Montérégie-Est';
 function lienRecrutementEst() {
   return `<a href="mailto:${COURRIEL_RECRUTEMENT_EST}">${COURRIEL_RECRUTEMENT_EST}</a>`;
@@ -2718,9 +2717,8 @@ function htmlLigneContactEst(s, politique) {
   const nom = String(s.responsableNom || '').trim();
   const courrielBrut = String(s.responsableCourriel || '').trim();
   const nomOk = pol.afficherResponsableNom !== false && nom;
-  const courriel = pol.afficherResponsableCourriel === true ? courrielBrut : '';
-  /* 10 oct. 2026 : à défaut du courriel du responsable, le recrutement médical du CISSS de la
-     Montérégie-Est plutôt que « À venir ». */
+  /* L'adresse générale est annoncée comme telle, jamais posée en lien sur le nom d'une personne. */
+  const courriel = pol.afficherResponsableCourriel === true && courrielBrut !== COURRIEL_RECRUTEMENT_EST ? courrielBrut : '';
   const remplacement = `${LIBELLE_RECRUTEMENT_EST.replace(/^./, l => l.toUpperCase())} : ${lienRecrutementEst()}`;
   if (nomOk && courriel) {
     return `<p>Contact : <a href="mailto:${esc(courriel)}">${esc(nom)}</a>.</p>`;
@@ -5029,7 +5027,7 @@ function main() {
   console.log(`Sitemap            : ${entrees.length} URL`);
   console.log(`Redirections CF    : ${nRedirCf} (scripts/cloudflare-bulk-redirects.csv)`);
   console.log(`GMF-U canoniques   : ${Object.keys(HREF_GMFU_ETABLISSEMENT).length} fiches cliniques redirigées vers /etablissements/`);
-  console.log(`Courriels publiés  : site ${PUBLIER_COURRIELS_SITE ? 'OUI' : 'non'}, carte ${PUBLIER_COURRIELS_CARTE ? 'OUI' : (REGIONS_COURRIELS_CARTE.length ? 'cliniques ' + REGIONS_COURRIELS_CARTE.join(', ') + ' seulement' : 'non')} (masquer-courriels.js) ; Est : recrutement médical du CISSS`);
+  console.log('Courriels publiés  : adresses générales de recrutement seulement (Est, Centre, Ouest).');
   if (nouveaux.length) {
     console.log(`\nNouveaux slugs attribués (${nouveaux.length}) — désormais figés :`);
     nouveaux.forEach(n => console.log(`  id ${n.id} → /cliniques/${n.slug}/   (${n.nom})`));

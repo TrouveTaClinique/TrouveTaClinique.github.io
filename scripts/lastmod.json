@@ -1,11 +1,11 @@
 {
  "/": {
-  "empreinte": "a74dcfc30cdf07fbe7c65ff4e1d1b7b1a7506cdf",
-  "date": "2026-11-08"
+  "empreinte": "61dea0ac4049702490c8984000e8a02e0e4bba40",
+  "date": "2026-12-22"
  },
  "/a-propos/": {
-  "empreinte": "e86700e0e6ca5605c910d1a5f6a55bb15c327cfb",
-  "date": "2026-11-08"
+  "empreinte": "56e02800247352fa2e118fe61c735450221b5f82",
+  "date": "2026-12-22"
  },
  "/confidentialite/": {
   "empreinte": "bde6adaa17bfe76050dbe84c94a84526ca2211a8",
@@ -20,140 +20,140 @@
   "date": "2026-12-13"
  },
  "/monteregie-centre/": {
-  "empreinte": "7a74740d882f6094291f5e4adb9991cffeb572d5",
-  "date": "2026-11-08"
+  "empreinte": "f7aafc9a9338ebb152b4d7ab5afe3b89af5fce1a",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/cliniques/": {
-  "empreinte": "3534570fdc2792ed526370749515c6daf3c105e0",
-  "date": "2026-11-08"
+  "empreinte": "c3bd7e51d4bafa3417aff7d10fe4ac5b3f26516d",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/cliniques/clinique-medicale-du-college-gmf-richelieu-saint-cesaire/": {
-  "empreinte": "eb5a4ff6840ca357b7eab166c46b1accedb09f65",
-  "date": "2026-11-08"
+  "empreinte": "94963eeca87f236f594479d41c7b303ba199717b",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/cliniques/clinique-medicale-saint-luc-gmf-saint-luc-saint-eugene/": {
-  "empreinte": "7a349211a2e7217e41c71f1da766480f232c78d1",
-  "date": "2026-11-08"
+  "empreinte": "832f45623cc38847fd5b015261e6a07c84ca2d14",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/cliniques/clsc-de-henryville/": {
-  "empreinte": "e68041b8bfa084a0d0175c36bfc51c5c394df60b",
-  "date": "2026-11-08"
+  "empreinte": "9298e6086d5692264a7a08f5fa782bb9d721003e",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/cliniques/cooperative-de-sante-lac-champlain/": {
-  "empreinte": "a83d930765d756bd3d9a0aeb4564de4a527a97f0",
-  "date": "2026-11-08"
+  "empreinte": "3469ddb786c37e3642d49a52d4bca292786bcc4d",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/cliniques/cooperative-solidarite-sante-saint-blaise-sur-richelieu/": {
-  "empreinte": "c8e10d70e9b7ab9874b8547e70783877461ff294",
-  "date": "2026-11-08"
+  "empreinte": "a2c926370a0d60f3f3259b405e8cd8030306a673",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/cliniques/gmf-centre-medical-iberville/": {
-  "empreinte": "3c9afa2f85585a99816ccb39569a06f70aaa43c2",
-  "date": "2026-11-08"
+  "empreinte": "e1ced06de7d98c03b009e350e34bba4d539f5202",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/cliniques/gmf-centre-medical-st-hubert/": {
-  "empreinte": "33423a02d200f792b3faf65095174fbe021049ac",
-  "date": "2026-11-08"
+  "empreinte": "db4ceaa2ec1a70701eea86c3e2ba26d79cf16ec9",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/cliniques/gmf-du-coteau/": {
-  "empreinte": "469088296d37e6fdf44482edd34ebf4535ccc277",
-  "date": "2026-11-08"
+  "empreinte": "f6bae73736e843e7aea3565ed83269294b05ba90",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/cliniques/gmf-haut-richelieu/": {
-  "empreinte": "fc1b82af841aa1cc76543cedb11dd38e091d69f7",
-  "date": "2026-11-08"
+  "empreinte": "320d7fa2536c9d0725a978d1f82ff9ed967e5d62",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/cliniques/gmf-la-clinique-fort-chambly/": {
-  "empreinte": "e83ee494f23c100fea3ec56b202b1eff2991c314",
-  "date": "2026-11-08"
+  "empreinte": "911e9020c7699760d58b3b492c1d96f80711847b",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/cliniques/gmf-lapiniere/": {
-  "empreinte": "0ec4b2cca84b92fe4260dde0bb3790faf21bfcc0",
-  "date": "2026-11-08"
+  "empreinte": "cdd7eb622f9b23db0851f08a8f7b7f0aa5ae3e33",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/cliniques/gmf-medicentre-saint-jean/": {
-  "empreinte": "65217c19ffde0b4c13212027442dd4d3e67003d2",
-  "date": "2026-11-08"
+  "empreinte": "ec5652a4d6133d4ac8ea02e5ffc97491b315bf91",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/cliniques/gmf-pro-sante-marieville/": {
-  "empreinte": "444f62684197cb16adc2ad89a3805b23fb24828f",
-  "date": "2026-11-08"
+  "empreinte": "45448cf762c7894d1039a57ab26784609443609c",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/cliniques/gmf-r-clinique-azur/": {
-  "empreinte": "6ff3be8b9a32b85c145dd474848cb5d117a4039a",
-  "date": "2026-11-08"
+  "empreinte": "db7ca0c495a4603716dde3c4279a5b9c9ecf5397",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/cliniques/gmf-richelieu-saint-cesaire-clsc-du-richelieu/": {
-  "empreinte": "e744a88d53c41061ed6dc313dd555697d2376648",
-  "date": "2026-11-08"
+  "empreinte": "bd45e5a60d9633245df1fdafd4116e5046c5da0c",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/cliniques/gmf-saint-luc-saint-eugene-clinique-medicale-saint-eugene/": {
-  "empreinte": "4b874dec48c8762b2e7015da05bbb1ca5fefae6a",
-  "date": "2026-11-08"
+  "empreinte": "faee99c98a6e3794724a38c0966582916d02d4bf",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/cliniques/gmf-u-charles-le-moyne/": {
-  "empreinte": "ac2d08a9f2bda25cc676ab70e6332e815bff643f",
-  "date": "2026-11-08"
+  "empreinte": "3c383451fb211e1cc44ac7969f5b5126385b22e7",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/cliniques/gmf-u-de-saint-jean-sur-richelieu/": {
-  "empreinte": "76e0078c495d7e1e984d8f4de3ae62ba63032aab",
-  "date": "2026-11-08"
+  "empreinte": "f137b7bb45edefc60615ca0cd200030b601ddec2",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/cliniques/gmf-u-saint-hubert/": {
-  "empreinte": "e35e22c44749e6aee0a16718fc0123832e9032d0",
-  "date": "2026-11-08"
+  "empreinte": "8b799c390be90037d33c5e7eee25d3cf52b90226",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/cliniques/point-de-service-saint-cesaire-gmf-richelieu-saint-cesaire/": {
-  "empreinte": "917311666d3c960bef6e59ff2aae9a64c636baa4",
-  "date": "2026-11-08"
+  "empreinte": "04558d1abd7509ce586269cb8bf7e829b9a74c94",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/etablissements/": {
   "empreinte": "563ed4a6a79e658857392853ccba687a4bd3a3fa",
   "date": "2026-11-08"
  },
  "/monteregie-centre/etablissements/centre-de-pediatrie-sociale-l-etoile/": {
-  "empreinte": "0cbcbcd8bab516cc4ec85d705d5bc6543ba49144",
-  "date": "2026-11-08"
+  "empreinte": "b8b7f3845f7bfba4fc7fa30287cf899e31e4aca6",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/etablissements/chsld-de-saint-jean-sur-richelieu/": {
-  "empreinte": "ff02009bbcab8a56c9f6d0c10a4c16a2b086c16d",
-  "date": "2026-11-08"
+  "empreinte": "ac8311b4623c21b743353c5cd596be57dc59a1b2",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/etablissements/clinique-des-jeunes-du-bassin-de-chambly/": {
-  "empreinte": "1fd673a890cce5c7322f0be193a85fcb00719ef9",
-  "date": "2026-11-08"
+  "empreinte": "1e4f114f44b85f5bf1dd9856cc145cfb95a79851",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/etablissements/clinique-jeunesse-de-saint-jean-sur-richelieu/": {
-  "empreinte": "90891623a6c53895d04e892b48d0c1a390bf2ce1",
-  "date": "2026-11-08"
+  "empreinte": "4cb13e52c75088921ca8947487ac993dd6569625",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/etablissements/clsc-vallee-des-forts-soutien-a-domicile/": {
-  "empreinte": "807b004fc309267f512eea0f2a477d17d77dbc37",
-  "date": "2026-11-08"
+  "empreinte": "3b15eec4096d488cc353fb4768860f0973deb7f9",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/etablissements/gmf-u-de-saint-jean-sur-richelieu/": {
-  "empreinte": "0a12bd41f17da8b291cd6169ccbac1fac67d527b",
-  "date": "2026-11-08"
+  "empreinte": "8c3b29b2e81f89e0040b724e5e6fd3b8670b458f",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/etablissements/hopital-du-haut-richelieu/": {
-  "empreinte": "f5de910355dc15a1e043c756b23fa7731da6f53c",
-  "date": "2026-11-08"
+  "empreinte": "274a2b847d3c7858afae9a8a3c59985c6ae8d992",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/etablissements/manoir-soleil/": {
-  "empreinte": "bfd08ec1a9108ef90022772c7acd27a1adaebf23",
-  "date": "2026-11-08"
+  "empreinte": "bc3b56b028e1e594ab6b1188f0433eafcd58e954",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/rls/": {
-  "empreinte": "7fa47f3c5fb48e334e1726d99218964a672de010",
-  "date": "2026-11-08"
+  "empreinte": "5a6b9832266f613e5a58bc29aa5ff67d738e9d15",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/rls/champlain/": {
-  "empreinte": "e04c3304828e00aeabae872883fad857132b0c53",
-  "date": "2026-11-08"
+  "empreinte": "a7ec59ea8c98a2c0e4731ff3b84dd86855c2e11a",
+  "date": "2026-12-22"
  },
  "/monteregie-centre/rls/haut-richelieu-rouville/": {
-  "empreinte": "dce2d8b1962af091fbe7a56b2629bc23dea8e5a9",
-  "date": "2026-11-08"
+  "empreinte": "b3aa814dbf70d2d7c3801e068f1bbad69a44e966",
+  "date": "2026-12-22"
  },
  "/monteregie-est/": {
   "empreinte": "cc47cfede9d6db5d0917e53896bc7dcd33c8d3db",
@@ -164,180 +164,180 @@
   "date": "2026-11-08"
  },
  "/monteregie-est/cliniques/": {
-  "empreinte": "e8af3d8cd1e71859ffda5a1e3e8e0b86b033bd4b",
-  "date": "2026-11-08"
+  "empreinte": "40cb3a42c365fe34d5ed352b08cefab7b3a961a0",
+  "date": "2026-12-22"
  },
  "/monteregie-est/cliniques/camu-longueuil-gmf-petit-bois/": {
-  "empreinte": "8b393874928ef759aa23956fb0f5a5c6ec63f95c",
-  "date": "2026-11-08"
+  "empreinte": "a092d87e2d63d33901e1cb62eae69f8e9115fb15",
+  "date": "2026-12-22"
  },
  "/monteregie-est/cliniques/clinique-des-professionnels-de-la-sante-sorel-tracy-clinique-b/": {
-  "empreinte": "17758a6b0b78cf965013ba0d81ed710ea8dee008",
-  "date": "2026-11-08"
+  "empreinte": "eea4a205965f1368e3507334431363e0c536662e",
+  "date": "2026-12-22"
  },
  "/monteregie-est/cliniques/clinique-des-professionnels-de-la-sante-sorel-tracy-clinique-c-gmf-st-mathieu-de/": {
-  "empreinte": "8277854b9a4fe96156c7b40c8378379d64f0366b",
-  "date": "2026-11-08"
+  "empreinte": "4bd0f757eba97a81903e5b4fc8fbce1507e68d9d",
+  "date": "2026-12-22"
  },
  "/monteregie-est/cliniques/clinique-des-professionnels-de-la-sante-sorel-tracy/": {
-  "empreinte": "c446304dd1a338573ecb42ff42f3885cee0b2e6c",
-  "date": "2026-11-08"
+  "empreinte": "b4d590470d4000237897b64649fee0979f71fe71",
+  "date": "2026-12-22"
  },
  "/monteregie-est/cliniques/clinique-la-releve-gmf-petit-bois/": {
-  "empreinte": "5522ef86b217ee711c630927396c2e9102a39708",
-  "date": "2026-11-08"
+  "empreinte": "d13487ea7a56a533f4beaf9319d5b4889d7832d9",
+  "date": "2026-12-22"
  },
  "/monteregie-est/cliniques/clinique-medicale-les-2-chenes/": {
-  "empreinte": "00d4e7f7ca95bf43070a05d865b142b1049793b0",
-  "date": "2026-11-08"
+  "empreinte": "776571c9218785f70cad838e4461348f4eb5d371",
+  "date": "2026-12-22"
  },
  "/monteregie-est/cliniques/gmf-3090-saint-basile/": {
-  "empreinte": "5d8be60aa75f80e3bd9ca1d2704d52856751c8f8",
-  "date": "2026-11-08"
+  "empreinte": "2ab25a319a0101b5448f349f67a20efa29232e5f",
+  "date": "2026-12-22"
  },
  "/monteregie-est/cliniques/gmf-carrefour-de-la-vallee/": {
-  "empreinte": "568edb7aee8694df235048c9782cf6fafad93605",
-  "date": "2026-11-08"
+  "empreinte": "d085054db7457b82c129845dabcd760d99667292",
+  "date": "2026-12-22"
  },
  "/monteregie-est/cliniques/gmf-cooperative-de-solidarite-de-sante-de-la-mrc-d-acton/": {
-  "empreinte": "14a0b296ba302304d55bdc05a167f34add2d2fde",
-  "date": "2026-11-08"
+  "empreinte": "e3fea380b6bcf4c00f92c5d85b308ccc41e53407",
+  "date": "2026-12-22"
  },
  "/monteregie-est/cliniques/gmf-des-iles-percees/": {
-  "empreinte": "4bbf25a2829789399964bfd622c8fe0c0e093e37",
-  "date": "2026-11-08"
+  "empreinte": "a6d9918ae3196d8ab3cd0692def918160f08ce10",
+  "date": "2026-12-22"
  },
  "/monteregie-est/cliniques/gmf-des-patriotes-horizon/": {
-  "empreinte": "9806255515336ef5fa2df1996bb516f6527ae471",
-  "date": "2026-11-08"
+  "empreinte": "6f85aa4dd426b280c2f44aa67f6610354e57087f",
+  "date": "2026-12-22"
  },
  "/monteregie-est/cliniques/gmf-des-seigneuries/": {
-  "empreinte": "b6c6f538e14e47d8f1c80ce2a60ca53cc2f1d148",
-  "date": "2026-11-08"
+  "empreinte": "f2f5acb837d862c0bdc18ac69be0e063e13e8f69",
+  "date": "2026-12-22"
  },
  "/monteregie-est/cliniques/gmf-l-autre-maison/": {
-  "empreinte": "22466f8b74e198117c56645a6d054b16e5a56ea4",
-  "date": "2026-11-08"
+  "empreinte": "8c5c13245105b47617dbab1715d08b7bd66cb817",
+  "date": "2026-12-22"
  },
  "/monteregie-est/cliniques/gmf-laframboise/": {
-  "empreinte": "0594335625be723dd13217f082c7d28835597549",
-  "date": "2026-11-08"
+  "empreinte": "a5b20fbd6d80131ff40f51db36abe07d616f2426",
+  "date": "2026-12-22"
  },
  "/monteregie-est/cliniques/gmf-le-sentier/": {
-  "empreinte": "a580ebbe45e1337b49d7189ca18cf4c8d9c17440",
-  "date": "2026-11-08"
+  "empreinte": "fff26450be9a8a18d0d8931c66b21bedc2897933",
+  "date": "2026-12-22"
  },
  "/monteregie-est/cliniques/gmf-marguerite-d-youville/": {
-  "empreinte": "6ad9e1feb0f39045e443f3476a5d759a3c214680",
-  "date": "2026-11-08"
+  "empreinte": "cdcc14c10899909c15aa9596ef54e113f927ff30",
+  "date": "2026-12-22"
  },
  "/monteregie-est/cliniques/gmf-maska/": {
-  "empreinte": "fe1379ba9537bc524506cb230c8b2bc26f90c5de",
-  "date": "2026-11-08"
+  "empreinte": "d0bcfc758fc1dd70fdf5eee8c5983eda4545ecd2",
+  "date": "2026-12-22"
  },
  "/monteregie-est/cliniques/gmf-r-pierre-boucher/": {
-  "empreinte": "fa3d9f648aa082f6d1651c99de5c6c72c4498217",
-  "date": "2026-11-08"
+  "empreinte": "b909fd765132cdba714e7e53ac6f0dc720e04b16",
+  "date": "2026-12-22"
  },
  "/monteregie-est/cliniques/gmf-richelieu/": {
-  "empreinte": "7082d68c93f0d65e5d07b78f32d4b9cabb4c6196",
-  "date": "2026-11-08"
+  "empreinte": "479c931c6e83325f518b986876e9393d3bd04b3e",
+  "date": "2026-12-22"
  },
  "/monteregie-est/cliniques/gmf-sainte-julie/": {
-  "empreinte": "010a84107e616feb9fa5be27d3d3b9a6d36cb713",
-  "date": "2026-11-08"
+  "empreinte": "cb019e460b382324aed7a26838a47920fab5d1d1",
+  "date": "2026-12-22"
  },
  "/monteregie-est/etablissements/": {
-  "empreinte": "bec9964ac7061d8780b08995bd5f8f6fd9ff4495",
-  "date": "2026-11-08"
+  "empreinte": "63959bbdef5dd500a9a37821035b28e903a65042",
+  "date": "2026-12-22"
  },
  "/monteregie-est/etablissements/centre-d-hebergement-de-contrecoeur/": {
-  "empreinte": "4beb04772ac17a7d0efd3c05739b81fa9171f422",
-  "date": "2026-11-08"
+  "empreinte": "445a48351190a10f7c4274d071497a35faf51b42",
+  "date": "2026-12-22"
  },
  "/monteregie-est/etablissements/centre-d-hebergement-de-l-hotel-dieu-de-saint-hyacinthe/": {
-  "empreinte": "db515b406a8aeb69ec47c55fcc4b3213068a1bbd",
-  "date": "2026-11-08"
+  "empreinte": "8cb28be1ce3bfaf05ffe00443e7a6eeb5acc9429",
+  "date": "2026-12-22"
  },
  "/monteregie-est/etablissements/centre-d-hebergement-de-montarville/": {
-  "empreinte": "6c2eec21a0d2cb23be23c225cf957f20b542b8bf",
-  "date": "2026-11-08"
+  "empreinte": "939a5c31eee58f79b303948797b64b06924db160",
+  "date": "2026-12-22"
  },
  "/monteregie-est/etablissements/centre-d-hebergement-elisabeth-lafrance/": {
-  "empreinte": "60485911cbbe6d0f1d37684d3913faa1a06fadbe",
-  "date": "2026-11-08"
+  "empreinte": "948ba71da7b093a5ab1243c8db7391531f233942",
+  "date": "2026-12-22"
  },
  "/monteregie-est/etablissements/centre-d-hebergement-j-arsene-parenteau/": {
-  "empreinte": "c3384d25d3964d9c303cc24786add357ef29c81e",
-  "date": "2026-11-08"
+  "empreinte": "231402b943b8458111983cb5b3289f5cbd3a799a",
+  "date": "2026-12-22"
  },
  "/monteregie-est/etablissements/centre-d-hebergement-jeanne-crevier/": {
-  "empreinte": "b2ab787f3c727152c998deb4dd2e4c8ddb403267",
-  "date": "2026-11-08"
+  "empreinte": "0ca7ee6badd44b2dabdfec877528e66672596dab",
+  "date": "2026-12-22"
  },
  "/monteregie-est/etablissements/centre-d-hebergement-marguerite-adam/": {
-  "empreinte": "235d07c792cfabef67f9d1940a1c43ec6b89e7ff",
-  "date": "2026-11-08"
+  "empreinte": "ffe62392fd7756738d06155fd0c8682d7e43ad37",
+  "date": "2026-12-22"
  },
  "/monteregie-est/etablissements/centre-de-detention/": {
-  "empreinte": "93315f8b63732c2a3ae4dec67ecb67558bcb5953",
-  "date": "2026-11-08"
+  "empreinte": "fde1caf737c6f88c554c3b505d6142309b8b8aac",
+  "date": "2026-12-22"
  },
  "/monteregie-est/etablissements/centre-de-readaptation-en-dependance-longueuil/": {
-  "empreinte": "be0e30c88c63d0a1a2469d4710881e2878560358",
-  "date": "2026-11-08"
+  "empreinte": "3d09157966f5d997f278de37f5d3107981f2c378",
+  "date": "2026-12-22"
  },
  "/monteregie-est/etablissements/centre-de-readaptation-en-dependance-saint-hyacinthe/": {
-  "empreinte": "acc5d0a4e5c0ccd3fbde2dfc66e9899d22645418",
-  "date": "2026-11-08"
+  "empreinte": "28d7acedba959122b24b2620a2d8ec652aaa9773",
+  "date": "2026-12-22"
  },
  "/monteregie-est/etablissements/centre-de-readaptation-en-dependance-saint-philippe/": {
-  "empreinte": "1882f1c0e4fd7414e8941d07791b320da20b1f7a",
-  "date": "2026-11-08"
+  "empreinte": "3a43e864b57739aff44548163c0f861cfc9c6c47",
+  "date": "2026-12-22"
  },
  "/monteregie-est/etablissements/clsc-de-longueuil-ouest/": {
-  "empreinte": "d9d477de3be4803b16a144edf2cd14d5099528d9",
-  "date": "2026-11-08"
+  "empreinte": "49bd1b2abb7ef95be821311456f21355b1213c98",
+  "date": "2026-12-22"
  },
  "/monteregie-est/etablissements/clsc-des-maskoutains/": {
-  "empreinte": "e5989d0e0ef4967de7ecf7efbc692f30aa4ee5af",
-  "date": "2026-11-08"
+  "empreinte": "834523c043c1c9aba38cf96c65ca2fa8ad8c93b2",
+  "date": "2026-12-22"
  },
  "/monteregie-est/etablissements/clsc-des-patriotes/": {
-  "empreinte": "ab8d48a40ad1aceca5d8962a2be4581fe6b826cb",
-  "date": "2026-11-08"
+  "empreinte": "5072f2008b8604442b48da5a90d61fd4c87886c6",
+  "date": "2026-12-22"
  },
  "/monteregie-est/etablissements/clsc-des-seigneuries/": {
-  "empreinte": "2bd4b4d3283d4108bea7948536ebe0897311e82a",
-  "date": "2026-11-08"
+  "empreinte": "2915cbb7bff9c54fe47315f6773c7daefa741fb3",
+  "date": "2026-12-22"
  },
  "/monteregie-est/etablissements/clsc-gaston-belanger/": {
-  "empreinte": "6e7e8ca999dce5fae9408ed3ec739d738182071c",
-  "date": "2026-11-08"
+  "empreinte": "099792a1b4024c9d0b1415e63e961179ee296965",
+  "date": "2026-12-22"
  },
  "/monteregie-est/etablissements/clsc-simonne-monet-chartrand/": {
-  "empreinte": "24b3689561c6abbd04a550f0133df530d1c78be6",
-  "date": "2026-11-08"
+  "empreinte": "4bbc83081322c250d09b1fd4ec589992f187c48a",
+  "date": "2026-12-22"
  },
  "/monteregie-est/etablissements/gmf-u-des-monteregiennes/": {
-  "empreinte": "0eb7093ce8612ebc37b5857eefb4008a320d9908",
-  "date": "2026-11-08"
+  "empreinte": "89bdaa3dce3e4807b0ca80c0403ec6abb2ae806f",
+  "date": "2026-12-22"
  },
  "/monteregie-est/etablissements/gmf-u-richelieu-yamaska/": {
-  "empreinte": "0cf531f94366584ee2555b5b5e9a23cc21f16a2c",
-  "date": "2026-11-08"
+  "empreinte": "5acc48cb116e7f41cbf09bb2970d52c1faf24a84",
+  "date": "2026-12-22"
  },
  "/monteregie-est/etablissements/hopital-honore-mercier/": {
-  "empreinte": "a2b0ec3216056a39c879cc16bf35ff7739e5df13",
-  "date": "2026-11-08"
+  "empreinte": "4c9c838269e073d9876226d4ee66fb7078cb54e0",
+  "date": "2026-12-22"
  },
  "/monteregie-est/etablissements/hopital-pierre-boucher/": {
-  "empreinte": "cd0436a506d1b05fc735d5cc37116f6eab8eeeaf",
-  "date": "2026-11-08"
+  "empreinte": "28c56f306ce16ee38c1125e1e4a813066feede6c",
+  "date": "2026-12-22"
  },
  "/monteregie-est/etablissements/hotel-dieu-de-sorel/": {
-  "empreinte": "0fe50d2e15acaef5c01ccb318a8cb11cf6619b92",
-  "date": "2026-11-08"
+  "empreinte": "4645bd3ce429d207c4120f8bbbc8d1dd6cdb9c47",
+  "date": "2026-12-22"
  },
  "/monteregie-est/ptem-u/": {
   "empreinte": "c5e22a75cf0e185ddca273da67e05579a91fa1b4",
@@ -348,132 +348,132 @@
   "date": "2026-12-05"
  },
  "/monteregie-est/rls/": {
-  "empreinte": "84f9074a2d285e9e853dc3c3231db54d3cd2f812",
-  "date": "2026-11-08"
+  "empreinte": "f474bd6e94cd840688de43d7cbaa38e689c394f5",
+  "date": "2026-12-22"
  },
  "/monteregie-est/rls/pierre-boucher/": {
-  "empreinte": "f08f54a6b630e7913ddaef17be9bf627a5df5283",
-  "date": "2026-11-08"
+  "empreinte": "e13e90364e7abf788275157f9e7da9263f98c2d3",
+  "date": "2026-12-22"
  },
  "/monteregie-est/rls/pierre-de-saurel/": {
-  "empreinte": "460a81daf5209180e7925e46b99974074957170c",
-  "date": "2026-11-08"
+  "empreinte": "fd28e3f4807ed675af4b553bc926fe3f89d03e56",
+  "date": "2026-12-22"
  },
  "/monteregie-est/rls/richelieu-yamaska/": {
-  "empreinte": "0bbaefedc45966d0f26d2e26ddae299e9409edf5",
-  "date": "2026-11-08"
+  "empreinte": "166a76924fcff108acff91028423e03d3b7cff56",
+  "date": "2026-12-22"
  },
  "/monteregie-est/video/": {
   "empreinte": "6dab760518f96971d832dc6ae16b657a8a620358",
   "date": "2026-11-08"
  },
  "/monteregie-ouest/": {
-  "empreinte": "9d62a8b8bbd69693fa4bd5a8ee52a71ba0ff458e",
-  "date": "2026-11-08"
+  "empreinte": "7fda3f17425afe424778974f0f8f9f0b7f586c36",
+  "date": "2026-12-22"
  },
  "/monteregie-ouest/cliniques/": {
-  "empreinte": "0248389332978b662e40c215990c6a8432b1c142",
-  "date": "2026-11-08"
+  "empreinte": "a5d416954bcc9f2fbbabf3111a23a8fda0972edb",
+  "date": "2026-12-22"
  },
  "/monteregie-ouest/cliniques/beauharnois-en-sante-cooperative-de-solidarite/": {
-  "empreinte": "042ddf345c50267f82b37ff47a78695f86cabc0d",
-  "date": "2026-11-08"
+  "empreinte": "c6c609755095a64095e93d92e3b2cf8589dc4726",
+  "date": "2026-12-22"
  },
  "/monteregie-ouest/cliniques/centre-de-sante-medicentre-pincourt-gmf/": {
-  "empreinte": "59108717fdd74de5855aaec0412d85bb83882e70",
-  "date": "2026-11-08"
+  "empreinte": "973a4013088af9961d7be7a3fc3637322b07f0c2",
+  "date": "2026-12-22"
  },
  "/monteregie-ouest/cliniques/centre-medical-des-trois-lacs-gmf-des-trois-lacs/": {
-  "empreinte": "aefc283bb7af41b2ae5d7871c74f0152c0a8194f",
-  "date": "2026-11-08"
+  "empreinte": "d993df53e4cdca400b661c079c5c8cac55931894",
+  "date": "2026-12-22"
  },
  "/monteregie-ouest/cliniques/clinique-medicale-des-batisseurs-gmf-des-batisseurs/": {
-  "empreinte": "b4f8fe7e9a304deab00a3ca1a9ea90ade998a889",
-  "date": "2026-11-08"
+  "empreinte": "f66a71b21521a4ed3ec6c83bfc975978a5df522c",
+  "date": "2026-12-22"
  },
  "/monteregie-ouest/cliniques/gmf-carrefour-sante-le-saint-laurent/": {
-  "empreinte": "99c01f4efa9e5864de012d2715c6f994802b3d97",
-  "date": "2026-11-08"
+  "empreinte": "12eb608cd20e055d129f8d8b780939bccfeedf5c",
+  "date": "2026-12-22"
  },
  "/monteregie-ouest/cliniques/gmf-du-haut-saint-laurent-centre-medical-huntingdon/": {
-  "empreinte": "1e2382d360e7bb0a1b430489763cd0aa7284d3e4",
-  "date": "2026-11-08"
+  "empreinte": "d5b0e4f71d1fb23f6b3f5506b2c1a91510cf9895",
+  "date": "2026-12-22"
  },
  "/monteregie-ouest/cliniques/gmf-du-lac-saint-francois-clinique-medicale-havre-sante/": {
-  "empreinte": "8698dcdfd2b2ce24fea0594c105925301704ae19",
-  "date": "2026-11-08"
+  "empreinte": "bee4f94bbed99ada6dae99d2e807f47a1f757acd",
+  "date": "2026-12-22"
  },
  "/monteregie-ouest/cliniques/gmf-gmf-r-vaudreuil-dorion-polyclinique-medicale-vaudreuil/": {
-  "empreinte": "f704981bf0fec242c39ac18a841663ee5628f94a",
-  "date": "2026-11-08"
+  "empreinte": "56b7761344c9c21e8d92fa6147f6403ad9ec0c72",
+  "date": "2026-12-22"
  },
  "/monteregie-ouest/cliniques/gmf-hudson-hudson-medicentre/": {
-  "empreinte": "294e143405cc46abd3de6631dccd412dd767f8ab",
-  "date": "2026-11-08"
+  "empreinte": "81c6d1f45d646b471ef4995d83abc0f97798cd8f",
+  "date": "2026-12-22"
  },
  "/monteregie-ouest/cliniques/gmf-mercier/": {
-  "empreinte": "c71ac97ece1e3157656119a8124be094f41e4681",
-  "date": "2026-11-08"
+  "empreinte": "16cb118762076870fb3957dd7608bbbceaf50ba1",
+  "date": "2026-12-22"
  },
  "/monteregie-ouest/cliniques/gmf-ormstown-clinique-medicale-ormstown/": {
-  "empreinte": "27a31e3fd3ed0a4df7f2ad0e8514200b43c30a34",
-  "date": "2026-11-08"
+  "empreinte": "e401226156e385ceafc725f97188a1e2dc66e002",
+  "date": "2026-12-22"
  },
  "/monteregie-ouest/cliniques/gmf-r-le-trait-d-union/": {
-  "empreinte": "b699be4e9b9f522e7c33805e925265e097abca43",
-  "date": "2026-11-08"
+  "empreinte": "b096fa1e18a56c35a2593d4c3ca4ca2d267eba64",
+  "date": "2026-12-22"
  },
  "/monteregie-ouest/cliniques/gmf-rigaud-centre-de-sante-de-rigaud/": {
-  "empreinte": "6d60219a4e1cadd4b91b8c1a1d7dedc09ae06796",
-  "date": "2026-11-08"
+  "empreinte": "b9b4bec0d1b2e096a4fb22385b3dbe4a9c693e54",
+  "date": "2026-12-22"
  },
  "/monteregie-ouest/cliniques/gmf-roger-laberge/": {
-  "empreinte": "a205ad76ed3a09afdeb613ffd923504e11ef80f7",
-  "date": "2026-11-08"
+  "empreinte": "1d4e1f91a0726fb90bdb7bf58bd735dc99e90ff9",
+  "date": "2026-12-22"
  },
  "/monteregie-ouest/cliniques/gmf-saint-constant-de-la-gare/": {
-  "empreinte": "34d709ee480dfb9b8dc33ce2d69825c4ab7c68b7",
-  "date": "2026-11-08"
+  "empreinte": "3f6c878d20474d6f4ac36a3c34edaef057c9882b",
+  "date": "2026-12-22"
  },
  "/monteregie-ouest/cliniques/gmf-salaberry-clinique-medi-val/": {
-  "empreinte": "94affe3ff1001fae38dce5691153ac13157b3d01",
-  "date": "2026-11-08"
+  "empreinte": "67d3e13d2a437b7a53a57abfe79df7c6c0786028",
+  "date": "2026-12-22"
  },
  "/monteregie-ouest/cliniques/gmf-u-de-vaudreuil-soulanges/": {
-  "empreinte": "907626e2b7384a28678dce884882a52fad3da343",
-  "date": "2026-11-08"
+  "empreinte": "db16962cc7ed9ac85a05105d9729d355f747315b",
+  "date": "2026-12-22"
  },
  "/monteregie-ouest/cliniques/gmf-u-jardins-roussillon/": {
-  "empreinte": "db0757a3836353b4947ac79346e82e206e6a3671",
-  "date": "2026-11-08"
+  "empreinte": "36f91b748989efc1962b876f98dbcca830e772f0",
+  "date": "2026-12-22"
  },
  "/monteregie-ouest/cliniques/groupe-de-medecine-familiale-sante-ste-angelique/": {
-  "empreinte": "496366b799b31337c8b32e9f79e953dca7fb20fe",
-  "date": "2026-11-08"
+  "empreinte": "ba5101f512d12f0fe760c6d92bc84b87418db06f",
+  "date": "2026-12-22"
  },
  "/monteregie-ouest/rls/": {
-  "empreinte": "693e40ba20c1a9002e14b5b4a8d59d9bd4be5d6f",
-  "date": "2026-11-08"
+  "empreinte": "8785a72e165ab3540c3be347c2cc69edca54e7d6",
+  "date": "2026-12-22"
  },
  "/monteregie-ouest/rls/du-haut-saint-laurent/": {
-  "empreinte": "f6e015c1ea4e15e80c5c043127fa022471ff8b3b",
-  "date": "2026-11-08"
+  "empreinte": "06cf92efb5e5c542354540e81f5c903e06ef4d7a",
+  "date": "2026-12-22"
  },
  "/monteregie-ouest/rls/du-suroit/": {
-  "empreinte": "f44dced2f09cec14ca5979e81cec43c9f28e2bea",
-  "date": "2026-11-08"
+  "empreinte": "de1a7e6eab8106aab82d4ef1f14569c0ee038ed8",
+  "date": "2026-12-22"
  },
  "/monteregie-ouest/rls/jardins-roussillon/": {
-  "empreinte": "08d597a4a05615d2358daa3328765b46acf6e344",
-  "date": "2026-11-08"
+  "empreinte": "60f1e1a467282f0ec16c3cb955d3ed5c6477c92e",
+  "date": "2026-12-22"
  },
  "/monteregie-ouest/rls/vaudreuil-soulanges/": {
-  "empreinte": "84a8b6d59db0d9b39fe6f4d9c31f1a4bf63858ae",
-  "date": "2026-11-08"
+  "empreinte": "39fa886905de3f1abe7e731f2da3ecf07d9ea06d",
+  "date": "2026-12-22"
  },
  "/monteregie/": {
-  "empreinte": "419a2c5fcbf96f56df5b0a8fac77730f0f01c947",
-  "date": "2026-11-09"
+  "empreinte": "a769d972837c926e532f1c7ccfc52ada19a14db5",
+  "date": "2026-12-22"
  },
  "/recherche/": {
   "empreinte": "1ed5472478dcda123a67bebd3da8744b95cce971",
