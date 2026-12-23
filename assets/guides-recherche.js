@@ -23,7 +23,7 @@
     ['ecg', 'ekg', 'electrocardiogramme', 'holter'],
     ['fsc', 'formule sanguine', 'formule sanguine complete', 'cbc', 'hemogramme'],
     ['hba1c', 'a1c', 'hemoglobine glyquee', 'glycemie'],
-    ['dfg', 'dfge', 'debit de filtration glomerulaire', 'egfr', 'clairance de la creatinine', 'creatinine'],
+    ['dfg', 'dfge', 'debit de filtration glomerulaire', 'egfr', 'clairance de la creatinine', 'creatinine', 'creatininemie'],
     ['ira', 'insuffisance renale aigue', 'atteinte renale aigue', 'aki'],
     ['mcas', 'maladie coronarienne', 'coronaropathie', 'cardiopathie ischemique', 'angine', 'angor'],
     ['map', 'maladie arterielle peripherique', 'maladie vasculaire peripherique', 'claudication', 'claudication intermittente', 'ischemie des membres inferieurs'],
@@ -137,7 +137,7 @@
     ['lombalgie', 'mal de dos', 'douleur lombaire', 'lumbago', 'sciatique', 'lombosciatalgie'],
     ['gonalgie', 'douleur au genou', 'mal au genou', 'genou'],
     ['epaule douloureuse', 'douleur a l epaule', 'mal a l epaule', 'epaule'],
-    ['ipp', 'inhibiteur de la pompe a protons', 'inhibiteurs de la pompe a protons', 'pompe a protons', 'pompe a proton', 'pompeproton', 'omeprazole', 'pantoprazole', 'esomeprazole', 'rabeprazole', 'lansoprazole', 'dexlansoprazole'],
+    ['ipp', 'inhibiteur de la pompe a protons', 'inhibiteurs de la pompe a protons', 'pompe a protons', 'pompe a proton', 'pompeproton', 'pantoloc', 'tecta', 'nexium', 'prevacid', 'losec', 'dexilant', 'omeprazole', 'pantoprazole', 'esomeprazole', 'rabeprazole', 'lansoprazole', 'dexlansoprazole'],
     ['rgo', 'reflux', 'reflux gastro-oesophagien', 'brulure d estomac', 'pyrosis'],
     ['vertige', 'vppb', 'vertige positionnel'],
     ['hepatite b', 'vhb', 'hbv'],
@@ -174,7 +174,7 @@
     ['vaginite', 'vaginose', 'vaginose bacterienne', 'vulvovaginite', 'pertes vaginales', 'candidose vaginale'],
     ['cessation tabagique', 'arret tabagique', 'arret du tabac', 'renoncement au tabac', 'abandon du tabac', 'abandon du tabagisme', 'j arrete', 'jarrete', 'arreter de fumer', 'arret de fumer', 'cesser de fumer', 'arreter la cigarette'],
     ['hypothyroidie', 'thyroide', 'tsh', 'levothyroxine', 'synthroid'],
-    ['preeclampsie', 'pre eclampsie', 'hypertension gestationnelle'],
+    ['preeclampsie', 'pre eclampsie', 'hypertension gestationnelle', 'hta gravidique', 'hta gestationnelle', 'hypertension gravidique', 'hypertension de la grossesse', 'hypertension de grossesse', 'haute pression en grossesse'],
     ['hemorroide', 'hemorroides'],
     ['deprescription', 'deprescrire', 'sevrage medicament', 'cessation medicament'],
     /* Plan Guides du 27 sept. 2026 (proposition 21). « pied » (programme PIED) et « détresse » seule ne sont pas
@@ -212,6 +212,21 @@
      Contrairement aux GROUPES, la relation est à sens unique : « apixaban » trouve les guides
      sur les anticoagulants, mais « anticoagulant » ne cherche pas « apixaban ». */
   const CONCEPTS = [
+    /* Analyses de laboratoire et noms commerciaux (23 déc. 2026) : ces mots ne trouvaient rien. */
+    [['kaliemie', 'potassium serique'], ['hyperkaliemie', 'hypokaliemie']],
+    [['natremie', 'sodium serique'], ['hyponatremie', 'hypernatremie']],
+    [['calcemie', 'hypocalcemie', 'calcium serique', 'parathyroide', 'pth'], ['hypercalcemie', 'hyperparathyroidie']],
+    [['electrolytes', 'electrolyte', 'ions', 'ionogramme', 'desordre electrolytique', 'desordres electrolytiques'], ['hyperkaliemie', 'hypokaliemie', 'hyponatremie', 'hypercalcemie']],
+    [['uricemie'], ['hyperuricemie', 'arthrites microcristallines']],
+    [['ferritinemie'], ['ferritine']],
+    [['alat', 'asat', 'sgot', 'sgpt'], ['enzymes hepatiques']],
+    [['cholesterolemie', 'hypercholesterolemie', 'triglycerides', 'triglyceride', 'hypertriglyceridemie', 'crestor', 'rosuvastatine', 'lipitor', 'atorvastatine', 'ezetrol'], ['statine', 'lipides', 'dyslipidemie']],
+    [['seroquel', 'risperdal', 'zyprexa', 'abilify', 'quetiapine', 'risperidone', 'olanzapine', 'aripiprazole'], ['antipsychotique']],
+    [['estrogene', 'estrogenes', 'oestrogene', 'oestrogenes', 'estradiol', 'oestradiol'], ['hormonotherapie']],
+    [['d dimeres', 'd dimere', 'dimeres', 'dimere'], ['embolie pulmonaire', 'thrombose veineuse profonde']],
+    [['troponine', 'troponines'], ['syndrome coronarien aigu', 'douleur thoracique', 'infarctus']],
+    [['microalbuminurie', 'albuminurie', 'rac'], ['proteinurie', 'insuffisance renale']],
+    [['perte d un bebe', 'deces d un bebe', 'mort d un bebe'], ['deuil perinatal']],
     [['dysmenorrhee', 'regles douloureuses', 'crampes menstruelles', 'douleurs menstruelles', 'menstruations douloureuses'], ['endometriose', 'douleur pelvienne', 'saignements uterins anormaux']],
     [['rectorragie', 'rectorragies', 'saignement rectal', 'saignements rectaux', 'sang dans les selles', 'saignement anal'], ['hemorroides', 'anorectaux', 'cancer colorectal', 'cancer du colon']],
     [['saignement postmenopausique', 'saignements postmenopausiques', 'saignement post menopause', 'saignement apres la menopause', 'metrorragie postmenopausique'], ['cancer de l endometre', 'saignements uterins anormaux']],
