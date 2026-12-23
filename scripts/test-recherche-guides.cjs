@@ -297,3 +297,26 @@ test('requête surprise : balanoposthite puis guides ITSS, sans toucher aux autr
   assert.ok(res.length >= 10, res.length + ' résultats');
   for (const q of ['syphilis', 'balanite', 'itss', 'chlamydia gonorrhee']) assert.equal(R.estSurprise(q), false, q);
 });
+
+test('analyses de laboratoire : le nom de l’analyse mène aux guides (23 déc. 2026)', () => {
+  const attendus = {
+    'kaliémie': /hyperkaliemie/, 'natrémie': /hyponatremie/, 'calcémie': /hypercalcemie/, 'électrolytes': /hyperkaliemie|hyponatremie/,
+    'uricémie': /goutte/, 'ferritinémie': /ferritine/, 'créatininémie': /insuffisance renale|maladie renale/, 'triglycérides': /dyslipidemie|lipides|statine/,
+    'MGUS': /electrophorese/, 'vitesse de sédimentation': /vitesse de sedimentation/, 'urée': /uree/, 'culture de plaie': /culture de plaie/,
+    'troponine': /infarctus/, 'D-dimères': /embolie|thrombose/, 'microalbuminurie': /proteinurie|insuffisance renale/
+  };
+  for (const [q, motif] of Object.entries(attendus)) {
+    assert.ok(contient(parType(q, 4).map(r => r.title), motif), q + ' : ' + parType(q, 4).map(r => r.title).join(' | '));
+  }
+});
+
+test('noms commerciaux et sujets ajoutés le 23 déc. 2026', () => {
+  const attendus = {
+    'crestor': /statine/, 'pantoloc': /pompe a protons|ipp/, 'seroquel': /antipsychotique/, 'estrogène': /hormonotherapie|menopause/,
+    'deuil': /^deuil/, 'perte d’un bébé': /deuil perinatal/, 'HTA gravidique': /grossesse/, 'hépatite C': /hepatite c/,
+    'dépistage cancer du poumon': /depistage du cancer du poumon/, 'syndrome de fatigue chronique': /fatigue chronique/, 'commotion cérébrale': /craniocerebral|commotion/
+  };
+  for (const [q, motif] of Object.entries(attendus)) {
+    assert.ok(contient(parType(q, 4).map(r => r.title), motif), q + ' : ' + parType(q, 4).map(r => r.title).join(' | '));
+  }
+});

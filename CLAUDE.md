@@ -66,6 +66,8 @@ dates du sitemap selon le contenu réel des pages).
 - Champ `cat` = sujet clinique, jamais l'organisme (l'organisme a son propre filtre). Les sujets
   et leur ordre sont dans `ORDRE_SUJETS` (`scripts/generer-guides-cliniques.cjs`) ; un nouveau
   sujet doit y être ajouté (vérifié par `scripts/test-catalogue-guides.cjs`).
+  « Analyses de laboratoire » (23 déc. 2026) : fiches de l'INESSS sur l'utilisation judicieuse des analyses.
+- Ordre d'affichage : ne pas faire passer les ressources gratuites devant les autres (choix du propriétaire, 23 déc. 2026).
 - Titres : « Sujet : précision », sans trait d'union collé comme séparateur ; l'ancien titre
   va dans `tags` pour rester trouvable.
 - Aide-mémoires d'antibiotiques (3 nov. 2026, demande du propriétaire) : fiches `format: "aide-memoire"`, champ

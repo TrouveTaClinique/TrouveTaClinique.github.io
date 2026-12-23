@@ -2860,6 +2860,39 @@
     "format": "outil"
   },
   {
+    "title": "Céphalée chez l’adulte : quand demander une imagerie",
+    "org": "INESSS",
+    "cat": "Neurologie",
+    "tags": "céphalée mal de tête migraine imagerie scan IRM signes d’alerte drapeaux rouges adulte",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/Technologies/Outil_Cephalee_Adulte.pdf",
+    "desc": "Outil de l’INESSS pour la première ligne : indications cliniques qui justifient une imagerie devant une céphalée chez l’adulte.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "outil"
+  },
+  {
+    "title": "Céphalée chez l’enfant : quand demander une imagerie",
+    "org": "INESSS",
+    "cat": "Neurologie",
+    "tags": "céphalée mal de tête migraine imagerie scan IRM signes d’alerte drapeaux rouges enfant pédiatrie",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/Technologies/Outil_Cephalee_Enfant.pdf",
+    "desc": "Outil de l’INESSS pour la première ligne : indications cliniques qui justifient une imagerie devant une céphalée chez l’enfant.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "outil"
+  },
+  {
+    "title": "Encéphalomyélite myalgique / syndrome de fatigue chronique : outil d’aide à la prise en charge",
+    "org": "INESSS",
+    "cat": "Neurologie",
+    "tags": "EM SFC encéphalomyélite myalgique fatigue chronique épuisement malaise après effort",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/Usage_optimal/2023_EM_Fatigue_chronique_Outil_VF.pdf",
+    "desc": "Outil de l’INESSS pour la première ligne (avril 2023).",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "outil"
+  },
+  {
     "title": "Migraine : traitement de crise (patients)",
     "org": "CHUM",
     "cat": "Documents pour les patients",
@@ -3275,6 +3308,17 @@
     "desc": "Coupure à l’anus : soins, alimentation et traitements.",
     "verifie": "2026-10-02",
     "ajoute": "2026-09-28",
+    "format": "patient"
+  },
+  {
+    "title": "Deuil : des ressources pour mieux le vivre (patients)",
+    "org": "CHUM",
+    "cat": "Documents pour les patients",
+    "tags": "deuil perte décès mort proche endeuillé soutien",
+    "url": "https://chumontreal.qc.ca/sites/default/files/2021-10/601-1-le-deuil.pdf",
+    "desc": "Fiche santé du CHUM : comprendre le deuil et trouver du soutien.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
     "format": "patient"
   },
   {
@@ -4368,6 +4412,17 @@
     "format": "aide-memoire"
   },
   {
+    "title": "Asthme : outil d’aide à la prise en charge chez l’enfant et l’adulte",
+    "org": "INESSS",
+    "cat": "Respiratoire",
+    "tags": "asthme pompe inhalateur corticostéroïde inhalé plan d’action enfant adulte",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/Usage_optimal/Asthme_Outil_prise_en_charge_VF.pdf",
+    "desc": "Outil de l’INESSS pour la première ligne (septembre 2023), de l’évaluation au suivi. L’asthme sévère n’y est pas abordé.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "outil"
+  },
+  {
     "title": "Cellulite infectieuse chez l’adulte : antibiotiques de 1re ligne",
     "org": "INESSS",
     "cat": "Infections et ITSS",
@@ -4540,6 +4595,17 @@
     "verifie": "2026-11-03",
     "ajoute": "2026-11-03",
     "format": "aide-memoire"
+  },
+  {
+    "title": "Rougeole : repérage et diagnostic",
+    "org": "INESSS",
+    "cat": "Infections et ITSS",
+    "tags": "rougeole RRO éruption fièvre contagion isolement diagnostic sérologie",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/Usage_optimal/Rougeole_Aide-a-la-decision_VF.pdf",
+    "desc": "Outil d’aide à la décision de l’INESSS (avril 2024, révisé en mars 2025).",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "outil"
   },
   {
     "title": "Centre de Crise l’Accès",
@@ -10314,6 +10380,28 @@
     "format": "patient"
   },
   {
+    "title": "Commotion cérébrale (TCCL) : conseils pour récupérer (patients)",
+    "org": "INESSS",
+    "cat": "Documents pour les patients",
+    "tags": "TCCL commotion cérébrale traumatisme craniocérébral léger retour à l’école travail sport signaux d’alerte",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/Traumatologie/INESSS_Depliant_TCCL_INESSS.pdf",
+    "desc": "Dépliant de l’INESSS : symptômes fréquents, signaux d’alerte et reprise graduelle des activités, de l’âge scolaire aux aînés.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "patient"
+  },
+  {
+    "title": "Ménopause : ce qu’il faut savoir sur l’hormonothérapie (patientes)",
+    "org": "INESSS",
+    "cat": "Documents pour les patients",
+    "tags": "ménopause périménopause hormonothérapie hormones bouffées de chaleur",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/Usage_optimal/Hormonotherapie/INESSS_Hormonotherapie_Fiche_patient_VF.pdf",
+    "desc": "Fiche de l’INESSS pour les personnes qui veulent en savoir plus sur les hormones comme option de traitement.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "patient"
+  },
+  {
     "title": "Constipation fonctionnelle et encoprésie chez l’enfant (dépliant pour les parents)",
     "org": "CHU Sainte-Justine",
     "cat": "Documents pour les patients",
@@ -11029,6 +11117,17 @@
     "format": "algorithme"
   },
   {
+    "title": "Hypertension de la grossesse et prééclampsie : suivi après l’accouchement (guide du médecin)",
+    "org": "CIUSSS de l’Estrie–CHUS",
+    "cat": "Santé des femmes et grossesse",
+    "tags": "hypertension gestationnelle prééclampsie éclampsie HTA grossesse HELLP post-partum risque cardiovasculaire suivi",
+    "url": "https://www.santeestrie.qc.ca/clients/SanteEstrie/Professionnels/medecine_obstetricale/MD_AmeliorerSantePTE_Grossesse_Hypertension_Final-2025-_11-24.pdf",
+    "desc": "Guide de l’Estrie (novembre 2025) : rappel des définitions et suivi de la santé après une grossesse compliquée d’hypertension.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "guide"
+  },
+  {
     "title": "Reflux gastro-œsophagien (algorithme)",
     "org": "CIUSSS de l’Estrie–CHUS",
     "cat": "Digestif et foie",
@@ -11271,6 +11370,17 @@
     "format": "guide"
   },
   {
+    "title": "Hypolipémiants (statines et ézétimibe) : protocole médical national",
+    "org": "INESSS",
+    "cat": "Cardiovasculaire et métabolique",
+    "tags": "statine ézétimibe cholestérol LDL dyslipidémie hypolipémiant risque cardiovasculaire ajustement PMN",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Ordonnances_collectives/Hypolipemiants/INESSS_PMN_hypolipemiants.pdf",
+    "desc": "Protocole de l’INESSS : ajustement des statines et de l’ézétimibe chez l’adulte, selon le risque cardiovasculaire.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "guide"
+  },
+  {
     "title": "Dépistage du cancer de la prostate par l’APS : outil d’aide à la discussion",
     "org": "INESSS",
     "cat": "Prévention et vaccination",
@@ -11291,6 +11401,17 @@
     "verifie": "2026-10-02",
     "ajoute": "2026-09-25",
     "format": "guide"
+  },
+  {
+    "title": "Ménopause : bénéfices et risques de l’hormonothérapie",
+    "org": "INESSS",
+    "cat": "Santé des femmes et grossesse",
+    "tags": "ménopause périménopause hormonothérapie hormones œstrogènes progestérone risques cancer du sein bouffées de chaleur",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/Usage_optimal/Hormonotherapie/INESSS_Hormonotherapie_Benefices_risques_VF.pdf",
+    "desc": "Outil de l’INESSS (septembre 2024) pour la première ligne : points à discuter avec la femme et données scientifiques.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "outil"
   },
   {
     "title": "Trouble du spectre de l’autisme : outil clinique de prise en charge et de suivi",
@@ -11477,6 +11598,50 @@
     "desc": "Démarche clinique complète dès 12 ans : évaluation, pharmacothérapie, soutien, orientation vers J’Arrête (2 déc. 2025).",
     "verifie": "2026-10-02",
     "ajoute": "2026-09-27",
+    "format": "guide"
+  },
+  {
+    "title": "TDAH : outil d’aide à la prise en charge chez les moins de 18 ans",
+    "org": "INESSS",
+    "cat": "Santé mentale, dépendances et sommeil",
+    "tags": "TDAH trouble du déficit de l’attention hyperactivité psychostimulant enfant adolescent transition vie adulte",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/ServicesSociaux/INESSS_TDAH_Outil_Prise_en_charge.pdf",
+    "desc": "Outil de l’INESSS pour la première ligne (novembre 2024) : TDAH chez les jeunes et transition vers la vie adulte.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "outil"
+  },
+  {
+    "title": "Anxiété chez les 12 à 17 ans : repérage, évaluation et traitement",
+    "org": "INESSS",
+    "cat": "Santé mentale, dépendances et sommeil",
+    "tags": "anxiété troubles anxieux adolescent jeune anxiété généralisée anxiété sociale trouble panique phobie agoraphobie anxiété de séparation psychothérapie",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/ServicesSociaux/Outil_Trouble_anxieux_INESSS_vfinale.pdf",
+    "desc": "Outil de l’INESSS pour la première ligne (janvier 2026) : repérage, démarche diagnostique, traitement et transitions de services.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "outil"
+  },
+  {
+    "title": "Anxiété et TOC chez les 12 à 17 ans : traitement pharmacologique",
+    "org": "INESSS",
+    "cat": "Santé mentale, dépendances et sommeil",
+    "tags": "anxiété trouble anxieux TOC trouble obsessionnel compulsif ISRS antidépresseur adolescent jeune",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/ServicesSociaux/Outil_Traitement_pharmacologique_Trouble_anxieux_INESSS.pdf",
+    "desc": "Outil de l’INESSS (2026) sur l’usage optimal des ISRS chez les jeunes de 12 à 17 ans qui ont un trouble anxieux ou un TOC.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "outil"
+  },
+  {
+    "title": "Trouble lié à l’usage d’opioïdes : traitement par agonistes opioïdes",
+    "org": "INESSS",
+    "cat": "Santé mentale, dépendances et sommeil",
+    "tags": "TUO opioïdes buprénorphine naloxone Suboxone méthadone agoniste dépendance sevrage surdose",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/Medicaments/GUO_TUO_FR.pdf",
+    "desc": "Guide de l’INESSS (mai 2021) sur le traitement par agonistes opioïdes du trouble lié à l’usage d’opioïdes.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
     "format": "guide"
   },
   {
@@ -18545,6 +18710,39 @@
     "ajoute": "2026-10-03"
   },
   {
+    "title": "Hépatite C : prise en charge et traitement (guide québécois)",
+    "org": "MSSS",
+    "cat": "Infections et ITSS",
+    "tags": "hépatite C VHC antiviraux à action directe ITSS dépistage traitement foie",
+    "url": "https://publications.msss.gouv.qc.ca/msss/fichiers/2022/22-267-01W.pdf",
+    "desc": "Guide du MSSS pour les professionnels de la santé (mai 2022, 92 pages).",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "guide"
+  },
+  {
+    "title": "Hépatite C : prise en charge et traitement (résumé du guide)",
+    "org": "MSSS",
+    "cat": "Infections et ITSS",
+    "tags": "hépatite C VHC antiviraux à action directe ITSS dépistage traitement foie",
+    "url": "https://publications.msss.gouv.qc.ca/msss/fichiers/2022/22-267-02W.pdf",
+    "desc": "Résumé du guide du MSSS (mai 2022, 37 pages).",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "guide"
+  },
+  {
+    "title": "Hépatite C : thérapies antivirales recommandées (supplément)",
+    "org": "MSSS",
+    "cat": "Infections et ITSS",
+    "tags": "hépatite C VHC antiviraux à action directe traitement génotype foie",
+    "url": "https://publications.msss.gouv.qc.ca/msss/fichiers/2022/22-267-03W.pdf",
+    "desc": "Supplément au guide du MSSS sur les antiviraux (mai 2022). Vérifier s’il existe une version plus récente.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "guide"
+  },
+  {
     "title": "Coqueluche : description de la maladie (Protocole d’immunisation du Québec)",
     "org": "MSSS",
     "cat": "Prévention et vaccination",
@@ -18644,6 +18842,17 @@
     "ajoute": "2026-10-03"
   },
   {
+    "title": "Dépistage du cancer du poumon : y participer ou pas ? (patients)",
+    "org": "MSSS",
+    "cat": "Documents pour les patients",
+    "tags": "cancer du poumon dépistage tomodensitométrie faible dose TAFD tabac fumeur décision partagée avantages inconvénients",
+    "url": "https://publications.msss.gouv.qc.ca/msss/fichiers/2026/26-902-02F.pdf",
+    "desc": "Outil d’aide à la décision du MSSS (2026) pour les personnes admissibles au dépistage.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "patient"
+  },
+  {
     "title": "Syndrome des ovaires polykystiques : diagnostic et prise en charge",
     "org": "CMAJ",
     "cat": "Santé des femmes et grossesse",
@@ -18699,6 +18908,17 @@
     "ajoute": "2026-10-03"
   },
   {
+    "title": "Déprescription des antipsychotiques en CHSLD : symptômes comportementaux de la démence",
+    "org": "INESSS",
+    "cat": "Gériatrie et troubles neurocognitifs",
+    "tags": "antipsychotique rispéridone quétiapine olanzapine déprescription SCPD démence trouble neurocognitif majeur CHSLD agitation",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/Medicaments/Outil_Deprescription_antipsychotiques.pdf",
+    "desc": "Outil de l’INESSS pour les médecins, pharmaciens et infirmiers qui exercent en CHSLD.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "outil"
+  },
+  {
     "title": "Délirium : fiche clinique de l’approche adaptée à la personne âgée",
     "org": "MSSS",
     "cat": "Gériatrie et troubles neurocognitifs",
@@ -18719,6 +18939,17 @@
     "format": "patient",
     "verifie": "2026-10-03",
     "ajoute": "2026-10-03"
+  },
+  {
+    "title": "Diabète de grossesse (dépliant pour les patientes)",
+    "org": "CHU Sainte-Justine",
+    "cat": "Documents pour les patients",
+    "tags": "diabète gestationnel diabète de grossesse glycémie alimentation",
+    "url": "https://www.chusj.org/getmedia/7c855881-3c75-41b1-a2bd-6b58b2813c1c/113022-DQC25-Depliant-4vol-DiabeteDeGrossesse-FR-10mars-MR-(004).pdf.aspx?ext=.pdf",
+    "desc": "Ce qu’est le diabète de grossesse, facteurs de risque et ressources.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "patient"
   },
   {
     "title": "Maltraitance des enfants : responsabilités et devoirs des médecins",
@@ -18809,6 +19040,39 @@
     "ajoute": "2026-10-03"
   },
   {
+    "title": "Grossesse compliquée de haute pression : améliorer sa santé (patientes)",
+    "org": "CIUSSS de l’Estrie–CHUS",
+    "cat": "Documents pour les patients",
+    "tags": "hypertension gestationnelle prééclampsie HTA grossesse HELLP post-partum",
+    "url": "https://www.santeestrie.qc.ca/clients/SanteEstrie/soins-services/Themes/Grossesse-accouchement/AmeliorerMaSanteGrossesseHypertension_FR_V01_2026-06-01.pdf",
+    "desc": "Document de l’Estrie (juin 2026) : formes de haute pression pendant la grossesse et santé par la suite.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "patient"
+  },
+  {
+    "title": "Deuil : trousse pour les personnes endeuillées et les parents (Montérégie-Centre)",
+    "org": "CISSS de la Montérégie-Centre",
+    "cat": "Documents pour les patients",
+    "tags": "deuil perte décès mort proche endeuillé enfant jeune groupe de soutien ligne d’écoute",
+    "url": "https://www.santemonteregie.qc.ca/sites/default/files/2022/03/troussedeuil_cisssmc.pdf",
+    "desc": "Trousse du CISSS de la Montérégie-Centre : réactions, conseils, accompagnement d’un enfant en deuil, groupes et lignes d’écoute.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "patient"
+  },
+  {
+    "title": "Deuil périnatal : guide pour les parents en deuil de leur bébé",
+    "org": "Santé Montérégie",
+    "cat": "Documents pour les patients",
+    "tags": "deuil périnatal mortinaissance décès bébé perte de grossesse fausse couche parents",
+    "url": "https://www.santemonteregie.qc.ca/sites/default/files/2022/10/guide_du_deuil_perinatal_vf.pdf",
+    "desc": "Guide révisé en 2026 : séjour à l’hôpital, retour à la maison, démarches et étapes du deuil.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "patient"
+  },
+  {
     "title": "Examen médical périodique : fiche de contrôle (femmes)",
     "org": "Collège des médecins de famille du Canada",
     "cat": "Prévention et vaccination",
@@ -18873,6 +19137,17 @@
     "format": "algorithme",
     "verifie": "2026-11-01",
     "ajoute": "2026-10-31"
+  },
+  {
+    "title": "Dépistage du cancer du poumon : information pour les professionnels",
+    "org": "MSSS",
+    "cat": "Prévention et vaccination",
+    "tags": "cancer du poumon dépistage tomodensitométrie faible dose TAFD tabac fumeur PLCO admissibilité critères référence",
+    "url": "https://publications.msss.gouv.qc.ca/msss/fichiers/2025/25-902-10W.pdf",
+    "desc": "Feuillet du MSSS (2025) : critères pour orienter une personne vers le dépistage, exclusions, avantages, limites et trajectoire.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "guide"
   },
   {
     "title": "Hésitation vaccinale : aide-mémoire pour le clinicien",
@@ -19216,6 +19491,28 @@
     "ajoute": "2026-10-31"
   },
   {
+    "title": "Traumatisme craniocérébral léger chez l’adulte : algorithme décisionnel",
+    "org": "INESSS",
+    "cat": "Urgence et traumatologie",
+    "tags": "TCCL commotion cérébrale traumatisme crânien scan cérébral règle canadienne Canadian CT Head Rule adulte",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/Traumatologie/Algo_decisionnel_TCCL_Adulte_2021.pdf",
+    "desc": "Algorithme de l’INESSS (mai 2021) : évaluer et gérer le risque de complications neurologiques graves après un TCCL chez l’adulte.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "algorithme"
+  },
+  {
+    "title": "Traumatisme craniocérébral léger chez l’enfant : algorithme décisionnel",
+    "org": "INESSS",
+    "cat": "Urgence et traumatologie",
+    "tags": "TCCL commotion cérébrale traumatisme crânien scan cérébral PECARN enfant pédiatrie",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/Traumatologie/Algo_decisionnel_TCCL_Pediatrique_2021.pdf",
+    "desc": "Algorithme de l’INESSS (mai 2021) : évaluer et gérer le risque de complications neurologiques graves après un TCCL chez l’enfant.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "algorithme"
+  },
+  {
     "title": "Prurit : démarche chez l’adulte (PABP)",
     "org": "FMPE",
     "cat": "Peau et yeux",
@@ -19458,6 +19755,17 @@
     "ajoute": "2026-10-31"
   },
   {
+    "title": "Déprescription des inhibiteurs de la pompe à protons (IPP) : algorithme (INESSS, 2025)",
+    "org": "INESSS",
+    "cat": "Digestif et foie",
+    "tags": "IPP pantoprazole oméprazole ésoméprazole lansoprazole déprescription arrêt reflux RGO dyspepsie",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/Medicaments/Inhibiteurs_pompe_protons_Algorithme_volet_2_INESSS.pdf",
+    "desc": "Algorithme de l’INESSS (juillet 2025) pour la première ligne : revoir l’indication d’un IPP pris depuis plus de 8 semaines chez l’adulte.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "algorithme"
+  },
+  {
     "title": "Autisme : repérage et suivi chez l’enfant (PABP)",
     "org": "FMPE",
     "cat": "Pédiatrie",
@@ -19500,5 +19808,137 @@
     "format": "guide",
     "verifie": "2026-10-31",
     "ajoute": "2026-10-31"
+  },
+  {
+    "title": "Électrophorèse des protéines sériques : quand la demander",
+    "org": "INESSS",
+    "cat": "Analyses de laboratoire",
+    "tags": "électrophorèse protéines EPS gammapathie monoclonale MGUS GMSI myélome dyscrasie plasmocytaire pic monoclonal analyse de laboratoire prise de sang bilan sanguin utilisation judicieuse pertinence",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/Biologie_medicale/AnBio_EPS_Fiche_INESSS_VF.pdf",
+    "desc": "Fiche de l’INESSS (mars 2026) : situations où l’analyse est indiquée ou non, et intervalles minimaux pour la répéter, dont le suivi d’une gammapathie monoclonale (GMSI).",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "outil"
+  },
+  {
+    "title": "Fer sérique : quand le demander",
+    "org": "INESSS",
+    "cat": "Analyses de laboratoire",
+    "tags": "fer sérique ferritine saturation transferrine TSAT bilan martial carence en fer anémie ferriprive analyse de laboratoire prise de sang bilan sanguin utilisation judicieuse pertinence",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/Biologie_medicale/AnBio_Fer_serique_Fiche_INESSS.pdf",
+    "desc": "Fiche de l’INESSS (septembre 2026) : place du fer sérique, de la ferritine et de la saturation de la transferrine dans la recherche d’une carence en fer.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "outil"
+  },
+  {
+    "title": "T4 libre : quand la demander",
+    "org": "INESSS",
+    "cat": "Analyses de laboratoire",
+    "tags": "T4 libre T4L thyroxine TSH thyroïde hypothyroïdie hyperthyroïdie analyse de laboratoire prise de sang bilan sanguin utilisation judicieuse pertinence",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/Biologie_medicale/AnBio_Fiche_T4L_INESSS.pdf",
+    "desc": "Fiche de l’INESSS (septembre 2026) : quand doser la T4 libre dans le diagnostic et le suivi d’une maladie thyroïdienne.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "outil"
+  },
+  {
+    "title": "Vitamine B12 : quand la doser",
+    "org": "INESSS",
+    "cat": "Analyses de laboratoire",
+    "tags": "vitamine B12 cobalamine carence anémie macrocytose neuropathie analyse de laboratoire prise de sang bilan sanguin utilisation judicieuse pertinence",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/Biologie_medicale/AnBio_VitamineB12_Fiche_INESSS_VF.pdf",
+    "desc": "Fiche de l’INESSS (mars 2026) : situations où le dosage de la vitamine B12 est indiqué ou non.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "outil"
+  },
+  {
+    "title": "Folates sériques : quand les doser",
+    "org": "INESSS",
+    "cat": "Analyses de laboratoire",
+    "tags": "folates acide folique carence anémie macrocytaire analyse de laboratoire prise de sang bilan sanguin utilisation judicieuse pertinence",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/Biologie_medicale/AnBio_FOLATE_Fiche_INESSS_VF.pdf",
+    "desc": "Fiche de l’INESSS (mars 2026) : situations où le dosage des folates est indiqué ou non.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "outil"
+  },
+  {
+    "title": "Vitamine D (25-OH) : quand la doser",
+    "org": "INESSS",
+    "cat": "Analyses de laboratoire",
+    "tags": "vitamine D 25-OH 25 hydroxyvitamine D carence ostéoporose analyse de laboratoire prise de sang bilan sanguin utilisation judicieuse pertinence",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/Technologies/Analyses_biomed_VitamineD25OH_Fiche_INESSS_VF.pdf",
+    "desc": "Fiche de l’INESSS (décembre 2025) : situations où le dosage de la vitamine D est indiqué ou non, selon le risque de carence.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "outil"
+  },
+  {
+    "title": "Urée sérique : quand la demander",
+    "org": "INESSS",
+    "cat": "Analyses de laboratoire",
+    "tags": "urée BUN créatinine fonction rénale DFG insuffisance rénale maladie rénale chronique analyse de laboratoire prise de sang bilan sanguin utilisation judicieuse pertinence",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/Biologie_medicale/AnBio_Fiche_Uree_serique_INESSS.pdf",
+    "desc": "Fiche de l’INESSS (septembre 2026) : place de l’urée et de la créatinine dans l’évaluation de la fonction rénale.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "outil"
+  },
+  {
+    "title": "Vitesse de sédimentation : quand la demander",
+    "org": "INESSS",
+    "cat": "Analyses de laboratoire",
+    "tags": "vitesse de sédimentation VS CRP protéine C réactive inflammation polymyalgia rheumatica artérite à cellules géantes analyse de laboratoire prise de sang bilan sanguin utilisation judicieuse pertinence",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/Biologie_medicale/AnBio_Fiche_Vitesse_INESSS_VF.pdf",
+    "desc": "Fiche de l’INESSS (mars 2026) : situations où la vitesse de sédimentation est indiquée ou non.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "outil"
+  },
+  {
+    "title": "AST : quand la demander",
+    "org": "INESSS",
+    "cat": "Analyses de laboratoire",
+    "tags": "AST ASAT aspartate aminotransférase ALT transaminases enzymes hépatiques foie fibrose FIB-4 analyse de laboratoire prise de sang bilan sanguin utilisation judicieuse pertinence",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/Technologies/Analyses_Biomed_AST_Fiche_INESSS_VF.pdf",
+    "desc": "Fiche de l’INESSS (décembre 2025) : quand doser l’AST pour investiguer une atteinte hépatique, dont le calcul d’un score de fibrose.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "outil"
+  },
+  {
+    "title": "Bilirubine directe : quand la demander",
+    "org": "INESSS",
+    "cat": "Analyses de laboratoire",
+    "tags": "bilirubine directe conjuguée ictère jaunisse cholestase syndrome de Gilbert analyse de laboratoire prise de sang bilan sanguin utilisation judicieuse pertinence",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/Technologies/Analyses_biomed_Bilirubine_directe_Fiche_INESSS_VF.pdf",
+    "desc": "Fiche de l’INESSS (décembre 2025) : quand doser la bilirubine directe après un résultat de bilirubine totale, chez le nouveau-né, l’enfant et l’adulte.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "outil"
+  },
+  {
+    "title": "Culture de plaie : pertinence et indications",
+    "org": "INESSS",
+    "cat": "Analyses de laboratoire",
+    "tags": "culture de plaie prélèvement écouvillon infection ulcère antibiotique microbiologie",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/Biologie_medicale/Outil_CulturePlaies.pdf",
+    "desc": "Outil de l’INESSS pour la première ligne : quand faire une culture, selon le type de plaie et la présence d’une infection.",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "outil"
+  },
+  {
+    "title": "Analyses de selles en cas de diarrhée : pertinence et indications",
+    "org": "INESSS",
+    "cat": "Analyses de laboratoire",
+    "tags": "analyse microbiologique des selles AMS coproculture parasites diarrhée gastroentérite adulte enfant",
+    "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Rapports/Biologie_medicale/outil_AMS_FR_VF.pdf",
+    "desc": "Outil de l’INESSS pour la première ligne : quand demander une analyse microbiologique des selles chez l’adulte et l’enfant (sans C. difficile ni ITSS).",
+    "verifie": "2026-12-23",
+    "ajoute": "2026-12-23",
+    "format": "outil"
   }
 ]

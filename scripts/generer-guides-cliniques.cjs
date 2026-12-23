@@ -16,7 +16,7 @@ const ORDRE_SUJETS = [
   'Gériatrie et troubles neurocognitifs', 'Os, articulations et douleur', 'Peau et yeux',
   'ORL (oreilles, nez, gorge)', 'Hématologie et oncologie',
   'Prévention et vaccination', 'Urgence et traumatologie', 'Soins palliatifs et niveaux de soins',
-  'Imagerie médicale', 'Pratique professionnelle et protocoles', 'Documents pour les patients',
+  'Imagerie médicale', 'Analyses de laboratoire', 'Pratique professionnelle et protocoles', 'Documents pour les patients',
   'Ressources communautaires'
 ];
 const SOURCE_COMMUNAUTAIRE = 'https://reseaudhabitationschezsoi.org/data/documents/Bottin-version-web_1.pdf';
@@ -294,7 +294,7 @@ ${l.map(r => `        <li><a href="${esc(r.url)}" target="_blank" rel="noopener 
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <link rel="stylesheet" href="/assets/seo-pages.css?v=99-hero-lieu">
   <link rel="stylesheet" href="/assets/guides-cliniques.css?v=124-aide-memoire">
-  <script src="/assets/guides-recherche.js?v=124-aide-memoire" defer></script>
+  <script src="/assets/guides-recherche.js?v=125-analyses" defer></script>
   <script src="/assets/guides-cliniques.js?v=124-aide-memoire" defer></script>
   <script src="/assets/guides-installer.js?v=124-aide-memoire" defer></script>${URL_AIGUILLAGE ? `
   <script src="/assets/guides-aiguillage.js?v=124-aide-memoire" defer></script>` : ''}
